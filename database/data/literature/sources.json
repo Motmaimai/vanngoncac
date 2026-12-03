@@ -1,0 +1,206 @@
+{
+  "feng": {
+    "label": "Zongheng · Hồ sơ tác giả",
+    "url": "https://www.zongheng.com/baike/10?bookId=43001",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "sword": {
+    "label": "Zongheng · Kiếm Lai",
+    "url": "https://www.zongheng.com/detail/672340",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "swordcast": {
+    "label": "Zongheng · Bách khoa Kiếm Lai",
+    "url": "https://book.zongheng.com/baike/105.html",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "snow": {
+    "label": "Zongheng · Bách khoa Tuyết Trung Hãn Đao Hành",
+    "url": "https://www.zongheng.com/baike/104?bookId=189169",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "fengtalk": {
+    "label": "Hàng Châu nhật báo · Phỏng vấn Phong Hỏa Hí Chư Hầu",
+    "url": "https://hznews.hangzhou.com.cn/wenti/content/2026-04/28/content_9213803.htm",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "gu": {
+    "label": "WebNovel · Reverend Insanity",
+    "url": "https://www.webnovel.com/book/7996858406002505/",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "craft": {
+    "label": "Văn Nghệ Báo · Danh sách tác giả tiêu biểu 2024",
+    "url": "https://image.chinawriter.com.cn/n1/2024/1225/c404023-40389145.html",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "ergen": {
+    "label": "China Writer · Hồ sơ Nhĩ Căn",
+    "url": "https://www.chinawriter.com.cn/n1/2016/1204/c403994-28923162.html",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "will": {
+    "label": "China Writer · Đọc Nhất Niệm Vĩnh Hằng",
+    "url": "https://www.chinawriter.com.cn/n1/2022/1027/c404027-32552932.html",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  },
+  "truth": {
+    "label": "WebNovel · Pursuit of the Truth",
+    "url": "https://www.webnovel.com/book/7853880705001905",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "heaven": {
+    "label": "WebNovel · I Shall Seal the Heavens",
+    "url": "https://www.webnovel.com/book/i-shall-seal-the-heavens_8058316805003405",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "mao": {
+    "label": "The Paper · Phỏng vấn Miêu Nị",
+    "url": "https://www.thepaper.cn/newsDetail_forward_30300822",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "maobooks": {
+    "label": "China Writer · Tiểu luận văn học mạng",
+    "url": "https://www.chinawriter.com.cn/n1/2019/0717/c404027-31239647.html",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  },
+  "chendong": {
+    "label": "Qidian · Thần Đông nhìn lại mười năm",
+    "url": "https://acts.qidian.com/2017/5806373/index.html",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "potato": {
+    "label": "China Writer · Hồ sơ Thiên Tàm Thổ Đậu",
+    "url": "https://www.chinawriter.com.cn/n1/2022/1109/c404947-32562213.html",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "potatobooks": {
+    "label": "Zongheng · Hồ sơ Thiên Tàm Thổ Đậu",
+    "url": "https://book.zongheng.com/baike/9.html",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "wangyu": {
+    "label": "Qidian · Danh mục Vong Ngữ",
+    "url": "https://acts.qidian.com/2017/5964103/index.html",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "wanginterview": {
+    "label": "Qidian · Giới thiệu Vong Ngữ",
+    "url": "https://acts.qidian.com/2022/221019/index.html",
+    "kind": "publisher",
+    "checked_on": "2026-12-03"
+  },
+  "squid": {
+    "label": "China Writer · Phỏng vấn Ái Tiềm Thủy Đích Ô Tặc",
+    "url": "https://image.chinawriter.com.cn/n1/2025/0107/c404024-40396807.html",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "squidbooks": {
+    "label": "China Writer · Hồ sơ Ái Tiềm Thủy Đích Ô Tặc",
+    "url": "https://www.chinawriter.com.cn/GB/n1/2021/0201/c404024-32018759.html",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "tomato": {
+    "label": "Chenggua · Phỏng vấn Ngã Cật Tây Hồng Thị",
+    "url": "https://news.chenggua.com/detail/15834.html",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "tomatobooks": {
+    "label": "Sina · Tác giả nhắc danh mục sáng tác",
+    "url": "https://www.sina.cn/news/detail/5321295990624641.html",
+    "kind": "author",
+    "checked_on": "2026-12-03"
+  },
+  "ling": {
+    "label": "China Writer · Ra mắt sách Ngạo Thế Cửu Trọng Thiên",
+    "url": "https://www.chinawriter.com.cn/news/2013/2013-07-03/166211.html",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "lingtalk": {
+    "label": "Sina · Phỏng vấn Phong Lăng Thiên Hạ",
+    "url": "https://booknews.sina.cn/zixun/2017-07-21/detail-ifyihrmf3101877.d.html?vt=4",
+    "kind": "interview",
+    "checked_on": "2026-12-03"
+  },
+  "bai": {
+    "label": "Baidu Baike · Bạch Ngưng Băng",
+    "url": "https://bkso.baidu.com/item/%E7%99%BD%E5%87%9D%E5%86%B0/18773803?fromModule=lemma_inlink",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "fang": {
+    "label": "Baidu Baike · Cổ Nguyệt Phương Chính",
+    "url": "https://bkso.baidu.com/item/%E5%8F%A4%E6%9C%88%E6%96%B9%E6%AD%A3/0?fromModule=lemma_inlink",
+    "kind": "reference",
+    "checked_on": "2026-12-03"
+  },
+  "han": {
+    "label": "Văn Nghệ Báo · Phàm Nhân Tu Tiên chuyển thể",
+    "url": "https://wyb.chinawriter.com.cn/content/202508/01/content80301.html",
+    "kind": "adaptation",
+    "checked_on": "2026-12-03"
+  },
+  "ning": {
+    "label": "WeTV · Tương Dạ chuyển thể",
+    "url": "https://wetv.vip/en/play/aqpepu9pk94kgua-Ever_Night",
+    "kind": "adaptation",
+    "checked_on": "2026-12-03"
+  },
+  "shi": {
+    "label": "WeTV · Thạch Hạo trong Hoàn Mỹ Thế Giới",
+    "url": "https://wetv.vip/en/play/oz5ppkfjx9niv57-Perfect%20World/y4100rboqwd-Shi%20Hao%20dared%20to%20grab%20my%20girl%20%7C%20Perfect%20World",
+    "kind": "adaptation",
+    "checked_on": "2026-12-03"
+  },
+  "xiao": {
+    "label": "WeTV · Đấu Phá Thương Khung chuyển thể",
+    "url": "https://wetv.vip/en/play/8rawc5epwdtac2u/j4103ptachg-EP01%3A_Battle_Through_The_Heavens%3A_Battle_Of_The_Two_Emperors",
+    "kind": "adaptation",
+    "checked_on": "2026-12-03"
+  },
+  "ethics": {
+    "label": "Stanford Encyclopedia of Philosophy · Chinese Ethics",
+    "url": "https://plato.stanford.edu/entries/ethics-chinese/",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  },
+  "dao": {
+    "label": "Stanford Encyclopedia of Philosophy · Daoism",
+    "url": "https://plato.stanford.edu/entries/daoism/",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  },
+  "buddhist": {
+    "label": "Stanford Encyclopedia of Philosophy · Ethics in Indian Buddhism",
+    "url": "https://plato.stanford.edu/entries/ethics-indian-buddhism/",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  },
+  "wuxia": {
+    "label": "China Writer · Nghiên cứu võ hiệp mạng",
+    "url": "https://www.chinawriter.com.cn/n1/2020/0918/c404027-31866320.html",
+    "kind": "research",
+    "checked_on": "2026-12-03"
+  }
+}

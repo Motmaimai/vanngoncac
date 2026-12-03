@@ -1,0 +1,18 @@
+[
+  {
+    "stable_key": "cau-ma-cam-ngo-01",
+    "title": "Câu chuyện được trao lại",
+    "content": "Nếu người khác đã kể hộ tuổi thơ của ta, lắng nghe thêm một người từng có mặt có thể làm đổi nghĩa cả một kỷ niệm.",
+    "content_type": "editorial_reflection",
+    "language": "vi",
+    "interpretation": "Khi đọc hành trình tìm sự thật, việc nhân vật tự kể và việc cộng đồng kể về họ nên được xem như hai lớp khác nhau.",
+    "reflection": "Một lời giải thích có thể an ủi mà vẫn không đúng. Từ chối lời giải thích ấy không có nghĩa từ chối tình cảm của người đã kể.",
+    "topic_slugs": [
+      "chap-niem",
+      "nhan-tinh"
+    ],
+    "source_id": "truth",
+    "chapter": null,
+    "seo_description": "Khi đọc hành trình tìm sự thật, việc nhân vật tự kể và việc cộng đồng kể về họ nên được xem như hai lớp khác nhau."
+  }
+]

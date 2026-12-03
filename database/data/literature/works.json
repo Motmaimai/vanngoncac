@@ -1,0 +1,628 @@
+[
+    {
+        "slug": "kiem-lai",
+        "name": "Kiếm Lai",
+        "original_name": "剑来",
+        "refs": [
+            "sword",
+            "swordcast"
+        ],
+        "short_description": "Từ một trấn nhỏ và nghề làm gốm, Kiếm Lai đưa Trần Bình An tới những con đường nơi cách giữ lời quan trọng không kém cách cầm kiếm.",
+        "description": "Tiểu thuyết đi từ nhịp sống của một thiếu niên ít chỗ dựa đến những hành trình qua các cộng đồng có luật lệ khác nhau. Người đọc có thể theo dõi việc một lời hứa đổi ý nghĩa ra sao khi nhân vật rời khỏi nơi mọi người biết tên nhau. Những cảnh học hỏi và sinh hoạt giúp việc trưởng thành có độ chậm cần thiết.",
+        "meta_description": "Từ một trấn nhỏ và nghề làm gốm, Kiếm Lai đưa Trần Bình An tới những con đường nơi cách giữ lời quan trọng không kém cách cầm kiếm.",
+        "author": "phong-hoa-hi-chu-hau",
+        "topics": [
+            "kiem-dao",
+            "truong-thanh"
+        ],
+        "artwork_key": "pine",
+        "meta_title": "Kiếm Lai – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 10,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tuyet-trung-han-dao-hanh",
+        "name": "Tuyết Trung Hãn Đao Hành",
+        "original_name": "雪中悍刀行",
+        "refs": [
+            "snow",
+            "fengtalk"
+        ],
+        "short_description": "Đường đi của Từ Phượng Niên nối giang hồ với triều chính. Một cuộc gặp bên đường có thể đặt lại câu hỏi về nghĩa vụ mà nhân vật thừa hưởng.",
+        "description": "Trong bối cảnh các thế lực triều đình và người giang hồ cùng tồn tại, nhân vật trung tâm nhìn thấy những dạng quyền lực rất khác nhau. Một người có tiếng nói ở biên địa chưa chắc có thể phân xử trong triều. Sự chênh lệch ấy cho phép tiểu thuyết chuyển từ chuyện đồng hành nhỏ sang quyết định ảnh hưởng nhiều người.",
+        "meta_description": "Đường đi của Từ Phượng Niên nối giang hồ với triều chính. Một cuộc gặp bên đường có thể đặt lại câu hỏi về nghĩa vụ mà nhân vật thừa hưởng.",
+        "author": "phong-hoa-hi-chu-hau",
+        "topics": [
+            "giang-ho",
+            "trach-nhiem"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Tuyết Trung Hãn Đao Hành – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 20,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tran-nhi-cau-dich-yeu-nghiet-nhan-sinh",
+        "name": "Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh",
+        "original_name": "陈二狗的妖孽人生",
+        "refs": [
+            "feng",
+            "fengtalk"
+        ],
+        "short_description": "Tác phẩm đô thị về Trần Nhị Cẩu dành chỗ cho tham vọng, sinh kế và những mối quan hệ thay đổi khi nhân vật rời môi trường quen thuộc.",
+        "description": "Có thể đặt truyện này bên cạnh hai bộ giang hồ của cùng tác giả để nhận ra sự khác biệt về quy mô. Tranh chấp ở đây gắn với chỗ đứng xã hội và cơ hội đời thường. Cách đọc đó giúp chú ý đến vai trò của điều kiện sống trong từng quyết định.",
+        "meta_description": "Tác phẩm đô thị về Trần Nhị Cẩu dành chỗ cho tham vọng, sinh kế và những mối quan hệ thay đổi khi nhân vật rời môi trường quen thuộc.",
+        "author": "phong-hoa-hi-chu-hau",
+        "topics": [
+            "nhan-tinh",
+            "truong-thanh"
+        ],
+        "artwork_key": "pine",
+        "meta_title": "Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 30,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "co-chan-nhan",
+        "name": "Cổ Chân Nhân",
+        "original_name": "蛊真人",
+        "refs": [
+            "gu"
+        ],
+        "short_description": "Phương Nguyên trở về quá khứ trong một thế giới dùng cổ. Ký ức cho nhân vật một lợi thế và buộc anh cân nhắc điều gì đáng đổi lấy tương lai.",
+        "description": "Truyện xây dựng xung đột từ nguồn lực hữu hạn, quan hệ thay đổi, và khoảng cách giữa điều nhân vật biết với điều những người khác biết. Giới thiệu này cũng có thể dùng để tra cứu bản dịch tiếng Anh Reverend Insanity. Việc kể ở điểm nhìn của Phương Nguyên tạo một trường hợp đọc về động cơ và hệ quả.",
+        "meta_description": "Phương Nguyên trở về quá khứ trong một thế giới dùng cổ. Ký ức cho nhân vật một lợi thế và buộc anh cân nhắc điều gì đáng đổi lấy tương lai.",
+        "author": "co-chan-nhan",
+        "topics": [
+            "lua-chon-va-he-qua",
+            "chap-niem"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Cổ Chân Nhân – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 40,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tien-cong-khai-vat",
+        "name": "Tiên Công Khai Vật",
+        "original_name": "仙工开物",
+        "refs": [
+            "craft"
+        ],
+        "short_description": "Tiên Công Khai Vật mang kỹ nghệ và hình ảnh cơ quan vào không gian tiên hiệp, mở ra một cách đọc về việc chế tác và sử dụng công cụ.",
+        "description": "Cốt lõi để khám phá là quan hệ giữa công cụ, người chế tác và nguồn lực họ có trong tay. Cảm giác kỳ ảo vì thế đến từ cách con người làm ra và vận dụng vật dụng. Văn Nghệ Báo ghi nhận tác phẩm trong đưa tin về một cuộc thi khai thác đề tài di sản.",
+        "meta_description": "Tiên Công Khai Vật mang kỹ nghệ và hình ảnh cơ quan vào không gian tiên hiệp, mở ra một cách đọc về việc chế tác và sử dụng công cụ.",
+        "author": "co-chan-nhan",
+        "topics": [
+            "tu-hanh",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Tiên Công Khai Vật – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 50,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tien-nghich",
+        "name": "Tiên Nghịch",
+        "original_name": "仙逆",
+        "refs": [
+            "ergen",
+            "will"
+        ],
+        "short_description": "Vương Lâm bắt đầu từ vị thế khiêm tốn trong một thế giới tu luyện. Hành trình của anh làm nổi bật ý chí, sự hữu hạn và những lựa chọn khó đảo ngược.",
+        "description": "Ngòi bút Nhĩ Căn đặt việc tiến bộ cạnh các đổi thay trong cách nhìn đời. Một cảnh tu luyện có thể giải quyết trở ngại trước mắt, còn một lần trở lại đời thường cho thấy những điều sức mạnh chưa giải quyết được. Điểm đọc này phù hợp với độc giả muốn theo dõi sự hình thành của chấp niệm.",
+        "meta_description": "Vương Lâm bắt đầu từ vị thế khiêm tốn trong một thế giới tu luyện. Hành trình của anh làm nổi bật ý chí, sự hữu hạn và những lựa chọn khó đảo ngược.",
+        "author": "nhi-can",
+        "topics": [
+            "chap-niem",
+            "sinh-tu"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Tiên Nghịch – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 60,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "cau-ma",
+        "name": "Cầu Ma",
+        "original_name": "求魔",
+        "refs": [
+            "truth",
+            "ergen"
+        ],
+        "short_description": "Cầu Ma theo chân Tô Minh đi tìm ý nghĩa của những điều anh được kể về bản thân. Bản dịch tiếng Anh mang tên Pursuit of the Truth.",
+        "description": "Mối căng thẳng của truyện nằm ở khoảng cách giữa ký ức và những gì nhân vật có thể kiểm chứng. Các điểm tựa từng quen thuộc đổi nghĩa khi Tô Minh gặp thêm người và đi qua địa vực mới. Giới thiệu dừng ở câu hỏi mở đầu để giữ trải nghiệm khám phá.",
+        "meta_description": "Cầu Ma theo chân Tô Minh đi tìm ý nghĩa của những điều anh được kể về bản thân. Bản dịch tiếng Anh mang tên Pursuit of the Truth.",
+        "author": "nhi-can",
+        "topics": [
+            "chap-niem",
+            "nhan-tinh"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Cầu Ma – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 70,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nga-duc-phong-thien",
+        "name": "Ngã Dục Phong Thiên",
+        "original_name": "我欲封天",
+        "refs": [
+            "heaven",
+            "ergen"
+        ],
+        "short_description": "Từ xuất phát điểm là một nho sinh, Mạnh Hạo bước vào chuyện tu luyện với thói quen quan sát và một giọng kể có chỗ cho sự hóm hỉnh.",
+        "description": "Bản dịch tiếng Anh I Shall Seal the Heavens giới thiệu nhân vật ngay từ mở đầu. Trải theo truyện là sự đổi khác của cách nhân vật đặt mục tiêu và hiểu những quy tắc mới. Các va chạm buồn cười xen cùng thử thách tạo khoảng nghỉ trong một tiến trình dài.",
+        "meta_description": "Từ xuất phát điểm là một nho sinh, Mạnh Hạo bước vào chuyện tu luyện với thói quen quan sát và một giọng kể có chỗ cho sự hóm hỉnh.",
+        "author": "nhi-can",
+        "topics": [
+            "tu-hanh",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Ngã Dục Phong Thiên – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 80,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhat-niem-vinh-hang",
+        "name": "Nhất Niệm Vĩnh Hằng",
+        "original_name": "一念永恒",
+        "refs": [
+            "will",
+            "ergen"
+        ],
+        "short_description": "Nỗi sợ chết kéo Bạch Tiểu Thuần vào đời tu luyện. Tính hài nảy sinh khi mong muốn an toàn của anh thường làm tình hình khó đoán hơn.",
+        "description": "So với các truyện tiên hiệp có giọng trầm hơn của Nhĩ Căn, truyện này dùng phản ứng rất đời thường để gây bất ngờ. Cách kể vừa cười vào các tình thế rắc rối vừa để người đọc theo dõi việc một người tìm chỗ của mình trong thiết chế môn phái.",
+        "meta_description": "Nỗi sợ chết kéo Bạch Tiểu Thuần vào đời tu luyện. Tính hài nảy sinh khi mong muốn an toàn của anh thường làm tình hình khó đoán hơn.",
+        "author": "nhi-can",
+        "topics": [
+            "sinh-tu",
+            "truong-thanh"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Nhất Niệm Vĩnh Hằng – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 90,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tuong-da",
+        "name": "Tương Dạ",
+        "original_name": "将夜",
+        "refs": [
+            "mao",
+            "maobooks",
+            "ning"
+        ],
+        "short_description": "Tương Dạ đặt bước đi của Ninh Khuyết giữa hành trình trưởng thành, tình đồng hành và những luật lệ được các thế lực khác nhau bảo vệ.",
+        "description": "Những cuộc gặp và việc học khiến nhân vật phải thay đổi cách nhìn về nơi mình sống. Một góc đọc là đối chiếu những lựa chọn riêng tư với hệ thống niềm tin chi phối cộng đồng. Bản chuyển thể thường dùng nhan đề quốc tế Ever Night và được ghi riêng trong nguồn.",
+        "meta_description": "Tương Dạ đặt bước đi của Ninh Khuyết giữa hành trình trưởng thành, tình đồng hành và những luật lệ được các thế lực khác nhau bảo vệ.",
+        "author": "mieu-ni",
+        "topics": [
+            "truong-thanh",
+            "trach-nhiem"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Tương Dạ – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 100,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "trach-thien-ky",
+        "name": "Trạch Thiên Ký",
+        "original_name": "择天记",
+        "refs": [
+            "mao",
+            "maobooks"
+        ],
+        "short_description": "Trạch Thiên Ký tiếp cận câu hỏi định mệnh qua việc một người trẻ tìm đường sống của mình giữa trật tự mà nhiều người coi là hiển nhiên.",
+        "description": "Thay vì chỉ theo dõi thắng bại, người đọc có thể chú ý các cảnh học, gặp gỡ và thương lượng. Những cảnh đó làm rõ khác biệt giữa một điều được coi là định sẵn với một giới hạn con người có thể thử thay đổi.",
+        "meta_description": "Trạch Thiên Ký tiếp cận câu hỏi định mệnh qua việc một người trẻ tìm đường sống của mình giữa trật tự mà nhiều người coi là hiển nhiên.",
+        "author": "mieu-ni",
+        "topics": [
+            "nghich-thien",
+            "doc-sach"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Trạch Thiên Ký – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 110,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "khanh-du-nien",
+        "name": "Khánh Dư Niên",
+        "original_name": "庆余年",
+        "refs": [
+            "mao",
+            "maobooks"
+        ],
+        "short_description": "Khánh Dư Niên là tiểu thuyết của Miêu Nị đặt một cá nhân có trải nghiệm khác thường vào đời sống gia đình và quyền lực của một triều đại giả tưởng.",
+        "description": "Nền tảng gia đình và những quan hệ ngoài gia đình lần lượt định hình vị trí của nhân vật. Việc hiểu một quy tắc không giống với việc có quyền sửa nó. Truyện vì thế vừa là chuyện thích nghi, vừa là cách đặt câu hỏi về giá trị của một quyết định trong môi trường chính trị.",
+        "meta_description": "Khánh Dư Niên là tiểu thuyết của Miêu Nị đặt một cá nhân có trải nghiệm khác thường vào đời sống gia đình và quyền lực của một triều đại giả tưởng.",
+        "author": "mieu-ni",
+        "topics": [
+            "nhan-tinh",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "pine",
+        "meta_title": "Khánh Dư Niên – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 120,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "chu-tuoc-ky",
+        "name": "Chu Tước Ký",
+        "original_name": "朱雀记",
+        "refs": [
+            "mao",
+            "maobooks"
+        ],
+        "short_description": "Chu Tước Ký thuộc giai đoạn sáng tác sớm của Miêu Nị và giúp mở rộng cách nhìn về tác giả ngoài các truyện cung đình quen thuộc.",
+        "description": "Danh mục do tác giả nhắc lại trong phỏng vấn đặt Chu Tước Ký trước Khánh Dư Niên. Khi đọc đặt cạnh các tác phẩm về sau, một câu hỏi hữu ích là cách chi tiết kỳ ảo làm thay đổi nhịp kể và độ gần gũi của nhân vật với đời sống trước mắt.",
+        "meta_description": "Chu Tước Ký thuộc giai đoạn sáng tác sớm của Miêu Nị và giúp mở rộng cách nhìn về tác giả ngoài các truyện cung đình quen thuộc.",
+        "author": "mieu-ni",
+        "topics": [
+            "nhan-sinh",
+            "doc-sach"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Chu Tước Ký – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 130,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "than-mo",
+        "name": "Thần Mộ",
+        "original_name": "神墓",
+        "refs": [
+            "chendong"
+        ],
+        "short_description": "Thần Mộ mở câu chuyện từ sự trở lại của một người sau quãng thời gian rất dài. Khoảng cách với quá khứ trở thành động lực để lần tìm nguyên nhân.",
+        "description": "Một đời người là thước đo quá ngắn khi đặt cạnh những kỷ nguyên mà nhân vật dần tiếp cận. Từ tiền đề đó, truyện có thể gợi cho người đọc hai câu hỏi: một ký ức còn giá trị gì với thế giới đã đổi thay, và ai được quyền kể lịch sử.",
+        "meta_description": "Thần Mộ mở câu chuyện từ sự trở lại của một người sau quãng thời gian rất dài. Khoảng cách với quá khứ trở thành động lực để lần tìm nguyên nhân.",
+        "author": "than-dong",
+        "topics": [
+            "sinh-tu",
+            "thien-dao"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Thần Mộ – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 140,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "gia-thien",
+        "name": "Già Thiên",
+        "original_name": "遮天",
+        "refs": [
+            "chendong"
+        ],
+        "short_description": "Già Thiên mở dần một thế giới tu luyện có nhiều dấu vết cổ xưa, theo bước những người phải học các quy tắc ở ngoài môi trường họ từng biết.",
+        "description": "Sự khám phá tạo sức nặng cho những lựa chọn có vẻ nhỏ lúc đầu. Địa danh, truyền thừa và dấu vết để lại có thể trở thành bằng chứng về một thời đại khác. Đây là một điểm đọc phù hợp cho người quan tâm tới cách tiểu thuyết xây dựng lịch sử hư cấu.",
+        "meta_description": "Già Thiên mở dần một thế giới tu luyện có nhiều dấu vết cổ xưa, theo bước những người phải học các quy tắc ở ngoài môi trường họ từng biết.",
+        "author": "than-dong",
+        "topics": [
+            "dai-dao",
+            "tu-hanh"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Già Thiên – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 150,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "hoan-my-the-gioi",
+        "name": "Hoàn Mỹ Thế Giới",
+        "original_name": "完美世界",
+        "refs": [
+            "chendong",
+            "shi"
+        ],
+        "short_description": "Hoàn Mỹ Thế Giới theo Thạch Hạo từ một điểm xuất phát nhỏ đến những vùng đất càng lúc càng rộng. Mỗi chặng buộc nhân vật xét lại điều mình biết.",
+        "description": "Truyện tăng dần quy mô bằng cách mở các cộng đồng, truyền thừa và xung đột khác nhau. Góc đọc đặt trọng tâm ở cách thế giới mở ra theo tuổi đời và trải nghiệm của nhân vật. Nguồn WeTV trong hồ sơ dùng để đối chiếu bản chuyển thể, không dùng để ghi thoại nguyên tác.",
+        "meta_description": "Hoàn Mỹ Thế Giới theo Thạch Hạo từ một điểm xuất phát nhỏ đến những vùng đất càng lúc càng rộng. Mỗi chặng buộc nhân vật xét lại điều mình biết.",
+        "author": "than-dong",
+        "topics": [
+            "truong-thanh",
+            "tu-hanh"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Hoàn Mỹ Thế Giới – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 160,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thanh-khu",
+        "name": "Thánh Khư",
+        "original_name": "圣墟",
+        "refs": [
+            "chendong"
+        ],
+        "short_description": "Thánh Khư tiếp cận một thế giới đang đổi khác, nơi biến động của môi trường khiến nhiều tri thức quen thuộc phải được xem xét lại.",
+        "description": "Cách gọi tên những điều chưa hiểu là một phần trải nghiệm đọc. Thay đổi của cảnh vật tạo ra cơ hội cho một số người, đồng thời buộc người khác sắp xếp lại cách sinh tồn. Nhịp đi từ nhận biết biến cố đến thử sức với quy tắc mới tạo một góc đọc riêng.",
+        "meta_description": "Thánh Khư tiếp cận một thế giới đang đổi khác, nơi biến động của môi trường khiến nhiều tri thức quen thuộc phải được xem xét lại.",
+        "author": "than-dong",
+        "topics": [
+            "thien-dao",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Thánh Khư – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 170,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "dau-pha-thuong-khung",
+        "name": "Đấu Phá Thương Khung",
+        "original_name": "斗破苍穹",
+        "refs": [
+            "potato",
+            "potatobooks"
+        ],
+        "short_description": "Tiêu Viêm phải xây dựng lại con đường tu luyện sau khi đánh mất vị thế. Câu chuyện chú trọng việc học, thử sức và những cuộc gặp trên đường.",
+        "description": "Cách chia hành trình thành các chặng giúp người đọc nhận ra sự dịch chuyển về năng lực lẫn mục tiêu của nhân vật. Các đoạn rèn luyện mở đường cho những cuộc gặp lớn hơn, song sự phụ thuộc vào người chỉ dẫn và nguồn lực vẫn là phần quan trọng của câu chuyện.",
+        "meta_description": "Tiêu Viêm phải xây dựng lại con đường tu luyện sau khi đánh mất vị thế. Câu chuyện chú trọng việc học, thử sức và những cuộc gặp trên đường.",
+        "author": "thien-tam-tho-dau",
+        "topics": [
+            "tu-hanh",
+            "truong-thanh"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Đấu Phá Thương Khung – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 180,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "vu-dong-can-khon",
+        "name": "Vũ Động Càn Khôn",
+        "original_name": "武动乾坤",
+        "refs": [
+            "potato",
+            "potatobooks"
+        ],
+        "short_description": "Vũ Động Càn Khôn bắt đầu ở tầm nhìn của một người trẻ trong gia tộc rồi mở ra những thử thách rộng hơn trên con đường võ đạo.",
+        "description": "Có thể đọc tác phẩm theo các cấp độ trách nhiệm. Một mục tiêu đặt ra vì gia đình thay đổi ý nghĩa khi nhân vật đi xa và gặp những cộng đồng khác. Điều làm mỗi chặng khác nhau nằm ở việc phải tìm một cách mới để sử dụng kiến thức đã có.",
+        "meta_description": "Vũ Động Càn Khôn bắt đầu ở tầm nhìn của một người trẻ trong gia tộc rồi mở ra những thử thách rộng hơn trên con đường võ đạo.",
+        "author": "thien-tam-tho-dau",
+        "topics": [
+            "tu-hanh",
+            "trach-nhiem"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Vũ Động Càn Khôn – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 190,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "dai-chua-te",
+        "name": "Đại Chúa Tể",
+        "original_name": "大主宰",
+        "refs": [
+            "potato",
+            "potatobooks"
+        ],
+        "short_description": "Đại Chúa Tể đặt hành trình của người trẻ trong một thế giới rộng lớn, nơi các địa vực và thế lực nối nhau xuất hiện cùng quá trình học hỏi.",
+        "description": "Khởi đầu cục bộ giúp người đọc làm quen với luật lệ, sau đó những cộng đồng và lựa chọn đồng hành mở rộng bối cảnh. Khi đọc cạnh Đấu Phá Thương Khung hoặc Vũ Động Càn Khôn, có thể chú ý sự khác biệt giữa xuất phát điểm và mục tiêu ban đầu của từng câu chuyện.",
+        "meta_description": "Đại Chúa Tể đặt hành trình của người trẻ trong một thế giới rộng lớn, nơi các địa vực và thế lực nối nhau xuất hiện cùng quá trình học hỏi.",
+        "author": "thien-tam-tho-dau",
+        "topics": [
+            "dai-dao",
+            "truong-thanh"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Đại Chúa Tể – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 200,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "pham-nhan-tu-tien",
+        "name": "Phàm Nhân Tu Tiên",
+        "original_name": "凡人修仙传",
+        "refs": [
+            "wangyu",
+            "wanginterview",
+            "han"
+        ],
+        "short_description": "Hàn Lập xuất thân bình thường và bước vào môi trường tu luyện với ít lợi thế sẵn có. Việc chuẩn bị và cân nhắc rủi ro định hình nhịp truyện.",
+        "description": "Theo dõi các bước đi của Hàn Lập cho thấy vai trò của việc tìm thông tin và dành đường lui. Thế giới truyện bộc lộ dần qua những môi trường có quy tắc khác nhau. Bản chuyển thể được ghi riêng để phân biệt tài liệu nhận diện với văn bản nguyên tác.",
+        "meta_description": "Hàn Lập xuất thân bình thường và bước vào môi trường tu luyện với ít lợi thế sẵn có. Việc chuẩn bị và cân nhắc rủi ro định hình nhịp truyện.",
+        "author": "vong-ngu",
+        "topics": [
+            "tu-hanh",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "pine",
+        "meta_title": "Phàm Nhân Tu Tiên – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 210,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ma-thien-ky",
+        "name": "Ma Thiên Ký",
+        "original_name": "魔天记",
+        "refs": [
+            "wangyu"
+        ],
+        "short_description": "Ma Thiên Ký mở ra hành trình của một người sống sót từ hoàn cảnh giam giữ, rồi tìm cách thích nghi khi bước vào một cộng đồng tu luyện mới.",
+        "description": "Chặng mở đầu tạo sự khác nhau giữa năng lực sinh tồn và khả năng học luật lệ của một tập thể. Hai kỹ năng ấy hỗ trợ nhau ở một số tình huống và xung đột ở những tình huống khác. Truyện thích hợp để đọc cách quá khứ theo đuổi nhân vật vào môi trường mới.",
+        "meta_description": "Ma Thiên Ký mở ra hành trình của một người sống sót từ hoàn cảnh giam giữ, rồi tìm cách thích nghi khi bước vào một cộng đồng tu luyện mới.",
+        "author": "vong-ngu",
+        "topics": [
+            "tu-hanh",
+            "nhan-tinh"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Ma Thiên Ký – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 220,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "huyen-gioi-chi-mon",
+        "name": "Huyền Giới Chi Môn",
+        "original_name": "玄界之门",
+        "refs": [
+            "wangyu",
+            "wanginterview"
+        ],
+        "short_description": "Huyền Giới Chi Môn là một tác phẩm kỳ ảo của Vong Ngữ, triển khai hành trình học hỏi khi nhân vật vượt khỏi những giới hạn tưởng đã quen thuộc.",
+        "description": "Nhan đề nhấn vào việc đi qua một ngưỡng. Dùng hình ảnh ấy như một góc đọc, có thể quan sát cách một quy tắc chỉ có hiệu lực trong phạm vi nhất định, và vì sao việc đến nơi mới buộc nhân vật sửa lại thước đo của mình.",
+        "meta_description": "Huyền Giới Chi Môn là một tác phẩm kỳ ảo của Vong Ngữ, triển khai hành trình học hỏi khi nhân vật vượt khỏi những giới hạn tưởng đã quen thuộc.",
+        "author": "vong-ngu",
+        "topics": [
+            "dai-dao",
+            "truong-thanh"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Huyền Giới Chi Môn – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 230,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "quy-bi-chi-chu",
+        "name": "Quỷ Bí Chi Chủ",
+        "original_name": "诡秘之主",
+        "refs": [
+            "squid",
+            "squidbooks"
+        ],
+        "short_description": "Quỷ Bí Chi Chủ đưa bí ẩn và kiến thức huyền học vào một thế giới đô thị. Những gì nhân vật biết thường quyết định cách anh có thể hành động.",
+        "description": "Truyện khuyến khích người đọc chú ý ai đang nói, thông tin đến từ đâu và phần nào còn bị che. Việc ghép dấu hiệu dần thay thế cảm giác rằng sức mạnh có thể trả lời mọi câu hỏi. Phỏng vấn tác giả là nguồn đối chiếu cho cách bộ truyện được đặt trong danh mục sáng tác.",
+        "meta_description": "Quỷ Bí Chi Chủ đưa bí ẩn và kiến thức huyền học vào một thế giới đô thị. Những gì nhân vật biết thường quyết định cách anh có thể hành động.",
+        "author": "ai-tiem-thuy-dich-o-tac",
+        "topics": [
+            "lua-chon-va-he-qua",
+            "nhan-tinh"
+        ],
+        "artwork_key": "pine",
+        "meta_title": "Quỷ Bí Chi Chủ – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 240,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhat-the-chi-ton",
+        "name": "Nhất Thế Chi Tôn",
+        "original_name": "一世之尊",
+        "refs": [
+            "squid",
+            "squidbooks"
+        ],
+        "short_description": "Nhất Thế Chi Tôn khai thác huyền huyễn phương Đông và việc đi qua nhiều tình thế có luật lệ riêng, tạo không gian cho các lựa chọn chưa từng được thử.",
+        "description": "Khi cùng một kỹ năng đi qua nhiều môi trường, giới hạn của nó thay đổi. Một góc đọc là so sánh phần đường nhân vật tự chọn với các nhiệm vụ và khuôn khổ đặt sẵn. Hình thức dịch chuyển giữa bối cảnh giúp câu hỏi đó có nhiều trường hợp cụ thể.",
+        "meta_description": "Nhất Thế Chi Tôn khai thác huyền huyễn phương Đông và việc đi qua nhiều tình thế có luật lệ riêng, tạo không gian cho các lựa chọn chưa từng được thử.",
+        "author": "ai-tiem-thuy-dich-o-tac",
+        "topics": [
+            "dai-dao",
+            "lua-chon-va-he-qua"
+        ],
+        "artwork_key": "river",
+        "meta_title": "Nhất Thế Chi Tôn – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 250,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "truong-da-du-hoa",
+        "name": "Trường Dạ Dư Hỏa",
+        "original_name": "长夜余火",
+        "refs": [
+            "squid",
+            "squidbooks"
+        ],
+        "short_description": "Trường Dạ Dư Hỏa đi qua một thế giới hậu thảm họa, theo dõi cách các cộng đồng nhỏ giữ lấy sinh kế, ký ức và khả năng hợp tác.",
+        "description": "Ở đây đường đi còn là cách gặp những người có kinh nghiệm sống khác nhau. Một quy tắc hữu ích với nơi này có thể gây khó cho nơi khác. Điểm đọc đáng chú ý là cách những lựa chọn ở cấp nhóm tác động đến niềm tin và cơ hội của người ở lại.",
+        "meta_description": "Trường Dạ Dư Hỏa đi qua một thế giới hậu thảm họa, theo dõi cách các cộng đồng nhỏ giữ lấy sinh kế, ký ức và khả năng hợp tác.",
+        "author": "ai-tiem-thuy-dich-o-tac",
+        "topics": [
+            "sinh-tu",
+            "trach-nhiem"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Trường Dạ Dư Hỏa – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 260,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tinh-than-bien",
+        "name": "Tinh Thần Biến",
+        "original_name": "星辰变",
+        "refs": [
+            "tomato",
+            "tomatobooks"
+        ],
+        "short_description": "Tinh Thần Biến đưa việc tu luyện từ môi trường ban đầu tới những địa vực càng lúc càng rộng, trong đó mỗi chặng có yêu cầu và giới hạn riêng.",
+        "description": "Mở rộng bối cảnh cũng là mở rộng những điều nhân vật buộc phải học. Có thể theo dõi sự thay đổi giữa mục tiêu gần với hướng đi dài hạn. Việc tác giả nhắc lại tác phẩm trong trao đổi về danh mục giúp đối chiếu tên nguyên bản và bút danh.",
+        "meta_description": "Tinh Thần Biến đưa việc tu luyện từ môi trường ban đầu tới những địa vực càng lúc càng rộng, trong đó mỗi chặng có yêu cầu và giới hạn riêng.",
+        "author": "nga-cat-tay-hong-thi",
+        "topics": [
+            "dai-dao",
+            "tu-hanh"
+        ],
+        "artwork_key": "plum",
+        "meta_title": "Tinh Thần Biến – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 270,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ban-long",
+        "name": "Bàn Long",
+        "original_name": "盘龙",
+        "refs": [
+            "tomato",
+            "tomatobooks"
+        ],
+        "short_description": "Bàn Long mượn một thế giới kỳ ảo có lục địa, gia tộc và truyền thừa để kể chuyện trưởng thành. Hành trình mở ra từ một phạm vi quen thuộc.",
+        "description": "So với Tinh Thần Biến, cảm giác về địa lý và các quy tắc thế giới khác đi, dù nhịp khám phá qua từng chặng vẫn rõ ràng. Một hướng đọc là chú ý sức nặng của xuất thân khi nhân vật có khả năng và trách nhiệm mới.",
+        "meta_description": "Bàn Long mượn một thế giới kỳ ảo có lục địa, gia tộc và truyền thừa để kể chuyện trưởng thành. Hành trình mở ra từ một phạm vi quen thuộc.",
+        "author": "nga-cat-tay-hong-thi",
+        "topics": [
+            "truong-thanh",
+            "tu-hanh"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Bàn Long – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 280,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thon-phe-tinh-khong",
+        "name": "Thôn Phệ Tinh Không",
+        "original_name": "吞噬星空",
+        "refs": [
+            "tomato",
+            "tomatobooks"
+        ],
+        "short_description": "Thôn Phệ Tinh Không nối bối cảnh Trái Đất sau biến động với hành trình vươn ra không gian. Quy mô thử thách lớn dần theo tầm nhìn của nhân vật.",
+        "description": "Việc ghép một môi trường quen thuộc với tầm vóc vũ trụ cho phép câu chuyện thay đổi thước đo nhiều lần. Có thể đọc các chặng theo câu hỏi người trẻ đang bảo vệ điều gì, và mục đích ấy giữ được bao nhiêu khi cộng đồng ban đầu trở nên xa xôi.",
+        "meta_description": "Thôn Phệ Tinh Không nối bối cảnh Trái Đất sau biến động với hành trình vươn ra không gian. Quy mô thử thách lớn dần theo tầm nhìn của nhân vật.",
+        "author": "nga-cat-tay-hong-thi",
+        "topics": [
+            "sinh-tu",
+            "truong-thanh"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Thôn Phệ Tinh Không – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 290,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ngao-the-cuu-trong-thien",
+        "name": "Ngạo Thế Cửu Trọng Thiên",
+        "original_name": "傲世九重天",
+        "refs": [
+            "ling",
+            "lingtalk"
+        ],
+        "short_description": "Sở Dương có cơ hội quay lại hành trình đời mình. Biết trước một số điều đặt ra trách nhiệm khác với việc đã từng chứng kiến chúng.",
+        "description": "Mô-típ trở về quá khứ giúp so sánh hai cách phản ứng trước hoàn cảnh gần nhau. Ở lần đi mới, ký ức hỗ trợ nhận ra cơ hội, nhưng không thể thay thế việc lựa chọn cách cư xử với người chưa biết tương lai. Tác phẩm có ghi nhận phát hành sách in trong nguồn.",
+        "meta_description": "Sở Dương có cơ hội quay lại hành trình đời mình. Biết trước một số điều đặt ra trách nhiệm khác với việc đã từng chứng kiến chúng.",
+        "author": "phong-lang-thien-ha",
+        "topics": [
+            "lua-chon-va-he-qua",
+            "duoc-va-mat"
+        ],
+        "artwork_key": "mist",
+        "meta_title": "Ngạo Thế Cửu Trọng Thiên – Hồ sơ tác phẩm văn học mạng",
+        "sort_order": 300,
+        "catalog_status": "published"
+    }
+]

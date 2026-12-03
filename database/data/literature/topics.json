@@ -1,0 +1,370 @@
+[
+    {
+        "slug": "nho-gia",
+        "name": "Nho gia",
+        "original_name": "儒家",
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Nho gia trong văn học gợi cách đọc về tu dưỡng, lễ, nghĩa và các quan hệ làm nên đời sống chung của nhân vật.",
+        "description": "Hãy chú ý cách một nhân vật học cư xử trong gia đình, trong vai trò người thầy hoặc trước cộng đồng. Khi bổn phận xung đột, cách nhân vật phân xử thường nói nhiều hơn một lời tự nhận. Nhãn Nho gia dành cho nội dung thực sự bàn về truyền thống này.",
+        "meta_description": "Nho gia trong văn học gợi cách đọc về tu dưỡng, lễ, nghĩa và các quan hệ làm nên đời sống chung của nhân vật.",
+        "artwork_key": "plum",
+        "meta_title": "Nho gia – Chủ đề văn chương",
+        "sort_order": 10,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "dao-gia",
+        "name": "Đạo gia",
+        "original_name": "道家",
+        "refs": [
+            "dao"
+        ],
+        "short_description": "Đạo gia mở góc đọc về thuận theo sự vật, giới hạn của ép buộc và cách con người điều chỉnh vị trí của mình trước thế giới.",
+        "description": "Đọc những cảnh có khoảng lặng, nhịp tự nhiên hay sự lùi lại giúp nhận ra khi nào truyện đang chất vấn ham muốn kiểm soát. Cần phân biệt các ý niệm triết học với tôn giáo, hình tượng kỳ ảo và các thuật ngữ tu luyện do tác giả sáng tạo.",
+        "meta_description": "Đạo gia mở góc đọc về thuận theo sự vật, giới hạn của ép buộc và cách con người điều chỉnh vị trí của mình trước thế giới.",
+        "artwork_key": "mist",
+        "meta_title": "Đạo gia – Chủ đề văn chương",
+        "sort_order": 20,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "phat-gia",
+        "name": "Phật gia",
+        "original_name": "佛家",
+        "refs": [
+            "buddhist"
+        ],
+        "short_description": "Phật gia trong văn chương là một lối đọc về khổ, sự bám víu, lòng từ và hệ quả của tác ý trong đời sống.",
+        "description": "Một cảnh thay đổi cách nhân vật nhìn sự mất mát có thể đặt câu hỏi khác với cảnh nói về công đức hoặc quả báo. Đọc sát điều văn bản thực sự thể hiện giúp tách diễn giải của người đọc khỏi lời dạy thuộc một truyền thống cụ thể.",
+        "meta_description": "Phật gia trong văn chương là một lối đọc về khổ, sự bám víu, lòng từ và hệ quả của tác ý trong đời sống.",
+        "artwork_key": "mist",
+        "meta_title": "Phật gia – Chủ đề văn chương",
+        "sort_order": 30,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "dai-dao",
+        "name": "Đại đạo",
+        "original_name": null,
+        "refs": [
+            "dao"
+        ],
+        "short_description": "Đại đạo là lối vào những đoạn văn bàn về đường đi lớn, giới hạn của tri thức và việc sống theo một nguyên tắc nhất quán.",
+        "description": "Các truyện có thể dùng cùng một từ cho nhiều hệ thống tư tưởng khác nhau. Khi đọc, hãy xem điều nhân vật gọi là đường lớn có được kiểm nghiệm trong cách họ hành động hay vẫn chỉ tồn tại như một danh xưng.",
+        "meta_description": "Đại đạo là lối vào những đoạn văn bàn về đường đi lớn, giới hạn của tri thức và việc sống theo một nguyên tắc nhất quán.",
+        "artwork_key": "plum",
+        "meta_title": "Đại đạo – Chủ đề văn chương",
+        "sort_order": 40,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thien-dao",
+        "name": "Thiên đạo",
+        "original_name": null,
+        "refs": [
+            "dao",
+            "ethics"
+        ],
+        "short_description": "Thiên đạo tập hợp các câu hỏi về trật tự của thế giới truyện, nơi con người đôi khi chỉ nhìn thấy một phần của quy luật.",
+        "description": "Phân biệt trật tự mà nhân vật tin với trật tự được diễn biến cho thấy. Hai tầng ấy có thể lệch nhau. Sự lệch này mở chỗ cho nhân vật sửa cách hiểu hoặc trả giá vì đã tin quá chắc vào một lời giải thích.",
+        "meta_description": "Thiên đạo tập hợp các câu hỏi về trật tự của thế giới truyện, nơi con người đôi khi chỉ nhìn thấy một phần của quy luật.",
+        "artwork_key": "pine",
+        "meta_title": "Thiên đạo – Chủ đề văn chương",
+        "sort_order": 50,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhan-tinh",
+        "name": "Nhân tính",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Nhân tính là chủ đề đọc về động cơ, năng lực lựa chọn và cách điều kiện sống bộc lộ những mặt khác nhau của con người.",
+        "description": "Một việc làm có thể xuất phát từ sợ hãi, quan tâm, lòng tự trọng hoặc nhiều điều cùng lúc. Đọc nhân tính đòi hỏi quan sát diễn biến trước và sau lựa chọn, vì một phản ứng trước nguy hiểm hiếm khi cho biết toàn bộ con người.",
+        "meta_description": "Nhân tính là chủ đề đọc về động cơ, năng lực lựa chọn và cách điều kiện sống bộc lộ những mặt khác nhau của con người.",
+        "artwork_key": "plum",
+        "meta_title": "Nhân tính – Chủ đề văn chương",
+        "sort_order": 60,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhan-sinh",
+        "name": "Nhân sinh",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Nhân sinh quy tụ những suy nghĩ về việc sống, làm người và tìm ý nghĩa qua các gặp gỡ, công việc và mất mát đời thường.",
+        "description": "Nhiều đoạn văn đáng nhớ bắt đầu ở việc nhỏ. Một bữa cơm, chuyến trở về hay lời hứa có thể soi cả một đoạn đời. Chủ đề hướng người đọc trở về cảnh cụ thể trước khi rút ra điều có thể mang theo.",
+        "meta_description": "Nhân sinh quy tụ những suy nghĩ về việc sống, làm người và tìm ý nghĩa qua các gặp gỡ, công việc và mất mát đời thường.",
+        "artwork_key": "pine",
+        "meta_title": "Nhân sinh – Chủ đề văn chương",
+        "sort_order": 70,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "truong-thanh",
+        "name": "Trưởng thành",
+        "original_name": null,
+        "refs": [
+            "wuxia"
+        ],
+        "short_description": "Trưởng thành theo dõi khi nhân vật sửa cách hiểu về bản thân, học chịu trách nhiệm hoặc nhận ra một khả năng mới để ứng xử.",
+        "description": "Cường độ thử thách chỉ là một phần. Có những thay đổi đến sau nhiều việc lặp lại, cùng sự hiện diện của người kiên nhẫn chỉ dẫn. Một dấu hiệu đáng tìm là nhân vật làm gì khác đi khi hoàn cảnh cũ trở lại.",
+        "meta_description": "Trưởng thành theo dõi khi nhân vật sửa cách hiểu về bản thân, học chịu trách nhiệm hoặc nhận ra một khả năng mới để ứng xử.",
+        "artwork_key": "pine",
+        "meta_title": "Trưởng thành – Chủ đề văn chương",
+        "sort_order": 80,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "co-doc",
+        "name": "Cô độc",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Cô độc đọc khoảng cách giữa một người và cộng đồng họ sống cùng, từ sự im lặng tự chọn đến cảm giác bị bỏ lại.",
+        "description": "Một nhân vật có thể đứng giữa nhiều người mà không tìm được người hiểu mình. Hãy xem câu chuyện để sự cô độc lộ ra qua lời kể, nhịp sống hay lựa chọn cuối ngày. Mỗi biểu hiện đặt ra một cách đọc khác.",
+        "meta_description": "Cô độc đọc khoảng cách giữa một người và cộng đồng họ sống cùng, từ sự im lặng tự chọn đến cảm giác bị bỏ lại.",
+        "artwork_key": "pine",
+        "meta_title": "Cô độc – Chủ đề văn chương",
+        "sort_order": 90,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "buong-bo",
+        "name": "Buông bỏ",
+        "original_name": null,
+        "refs": [
+            "buddhist"
+        ],
+        "short_description": "Buông bỏ là cách đọc những lúc người ta giảm sự lệ thuộc vào một vật, một mục tiêu hay một cách kể về chính mình.",
+        "description": "Các quyết định rời đi thường đi kèm hệ quả với người ở lại. Văn chương có thể cho thấy buông bỏ cũng là một việc phải học: nhìn đúng giá trị của điều từng níu giữ rồi tìm cách sống sau thay đổi.",
+        "meta_description": "Buông bỏ là cách đọc những lúc người ta giảm sự lệ thuộc vào một vật, một mục tiêu hay một cách kể về chính mình.",
+        "artwork_key": "mist",
+        "meta_title": "Buông bỏ – Chủ đề văn chương",
+        "sort_order": 100,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tieu-dao",
+        "name": "Tiêu dao",
+        "original_name": "逍遥",
+        "refs": [
+            "dao"
+        ],
+        "short_description": "Tiêu dao gợi sự rộng rãi trong cách sống và cách nhìn, nhất là khi nhân vật học thoát khỏi một thước đo quá hẹp.",
+        "description": "Đọc những cảnh lang du hoặc nhìn lại điều tưởng quan trọng giúp phân biệt chuyển động bên ngoài với thay đổi bên trong. Một người có thể đi rất xa mà còn bị trói bởi cùng một thước đo.",
+        "meta_description": "Tiêu dao gợi sự rộng rãi trong cách sống và cách nhìn, nhất là khi nhân vật học thoát khỏi một thước đo quá hẹp.",
+        "artwork_key": "plum",
+        "meta_title": "Tiêu dao – Chủ đề văn chương",
+        "sort_order": 110,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "chap-niem",
+        "name": "Chấp niệm",
+        "original_name": null,
+        "refs": [
+            "buddhist"
+        ],
+        "short_description": "Chấp niệm xuất hiện khi một ý nghĩ hoặc khát vọng chiếm phần quá lớn trong cách nhân vật hiểu sự việc và định hướng hành động.",
+        "description": "Sự bền lòng đôi khi giúp người ta chống lại hoàn cảnh. Hãy để ý khi nào lực đẩy đó bắt đầu che khuất chứng cứ, thu hẹp lựa chọn, hoặc buộc người khác gánh phần giá mà họ chưa từng đồng ý.",
+        "meta_description": "Chấp niệm xuất hiện khi một ý nghĩ hoặc khát vọng chiếm phần quá lớn trong cách nhân vật hiểu sự việc và định hướng hành động.",
+        "artwork_key": "river",
+        "meta_title": "Chấp niệm – Chủ đề văn chương",
+        "sort_order": 120,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhan-tinh-the-su",
+        "name": "Nhân tình",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Nhân tình ghi lại cách ân nghĩa, nể nang, tương trợ và kỳ vọng chi phối những cuộc gặp thường ngày trong văn chương.",
+        "description": "Một món nợ tình cảm có thể chỉ hiện ra vào lúc người ta từ chối một lời nhờ vả. Đọc theo chủ đề này là để ý điều được nói ra, điều ngầm hiểu và thứ tự nhân vật cân nhắc giữa hai phần ấy.",
+        "meta_description": "Nhân tình ghi lại cách ân nghĩa, nể nang, tương trợ và kỳ vọng chi phối những cuộc gặp thường ngày trong văn chương.",
+        "artwork_key": "pine",
+        "meta_title": "Nhân tình – Chủ đề văn chương",
+        "sort_order": 130,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thien-ac",
+        "name": "Thiện ác",
+        "original_name": null,
+        "refs": [
+            "ethics",
+            "buddhist"
+        ],
+        "short_description": "Thiện ác gom các đoạn đặt nhân vật trước việc phải đánh giá một cách làm, một động cơ hoặc một hệ quả vượt khỏi lợi ích riêng.",
+        "description": "Hãy thử xem ai đặt tên cho hành động ấy và ai chịu ảnh hưởng. Một việc được tán thành trong lời kể của người này có thể được người khác nhớ rất khác. Sự khác biệt giúp câu hỏi đạo đức có bối cảnh.",
+        "meta_description": "Thiện ác gom các đoạn đặt nhân vật trước việc phải đánh giá một cách làm, một động cơ hoặc một hệ quả vượt khỏi lợi ích riêng.",
+        "artwork_key": "mist",
+        "meta_title": "Thiện ác – Chủ đề văn chương",
+        "sort_order": 140,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "lua-chon-va-he-qua",
+        "name": "Lựa chọn và hệ quả",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Chủ đề này theo dấu việc một quyết định đổi đường đi của nhân vật và những người phải sống với kết quả của quyết định đó.",
+        "description": "Có những hậu quả xảy ra muộn, ở một nơi khác và với người ít có tiếng nói lúc chọn. Khi đọc, nên giữ cả hoàn cảnh khiến nhân vật quyết định lẫn quãng đường từ hành động đến hệ quả.",
+        "meta_description": "Chủ đề này theo dấu việc một quyết định đổi đường đi của nhân vật và những người phải sống với kết quả của quyết định đó.",
+        "artwork_key": "plum",
+        "meta_title": "Lựa chọn và hệ quả – Chủ đề văn chương",
+        "sort_order": 150,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "trach-nhiem",
+        "name": "Trách nhiệm",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Trách nhiệm đặt câu hỏi về việc một người nhận gánh phần nào của đời sống chung, do cam kết, vai trò hay quyết định tự chọn.",
+        "description": "Trong truyện, trách nhiệm thường trở nên rõ nhất khi nhiều lời hứa không thể giữ cùng lúc. Tìm xem nhân vật ưu tiên điều gì, giải thích với ai và chấp nhận hệ quả ra sao sẽ giúp đọc sâu hơn.",
+        "meta_description": "Trách nhiệm đặt câu hỏi về việc một người nhận gánh phần nào của đời sống chung, do cam kết, vai trò hay quyết định tự chọn.",
+        "artwork_key": "mist",
+        "meta_title": "Trách nhiệm – Chủ đề văn chương",
+        "sort_order": 160,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "duoc-va-mat",
+        "name": "Được và mất",
+        "original_name": null,
+        "refs": [
+            "ethics"
+        ],
+        "short_description": "Được và mất là lối đọc các cuộc đánh đổi, khi một thành quả mới làm thay đổi thời gian, quan hệ hoặc khả năng mà nhân vật đã có.",
+        "description": "Trong một lựa chọn, điều mất đi có khi chưa có tên ngay. Độc giả có thể so sánh cách nhân vật đánh giá cái giá trước khi làm với cách họ nghĩ về nó khi kết quả đã đủ rõ.",
+        "meta_description": "Được và mất là lối đọc các cuộc đánh đổi, khi một thành quả mới làm thay đổi thời gian, quan hệ hoặc khả năng mà nhân vật đã có.",
+        "artwork_key": "mist",
+        "meta_title": "Được và mất – Chủ đề văn chương",
+        "sort_order": 170,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhan-qua",
+        "name": "Nhân quả",
+        "original_name": null,
+        "refs": [
+            "buddhist"
+        ],
+        "short_description": "Nhân quả khuyến khích quan sát hành động, tác ý và điều kiện dẫn đến hệ quả, nhất là khi câu chuyện đi qua nhiều thế hệ.",
+        "description": "Cần phân biệt khái niệm nghiệp trong truyền thống Phật giáo với cách nhà văn dựng chuỗi nguyên nhân của cốt truyện. Việc hai tầng dùng chung một từ không làm chúng đồng nhất.",
+        "meta_description": "Nhân quả khuyến khích quan sát hành động, tác ý và điều kiện dẫn đến hệ quả, nhất là khi câu chuyện đi qua nhiều thế hệ.",
+        "artwork_key": "river",
+        "meta_title": "Nhân quả – Chủ đề văn chương",
+        "sort_order": 180,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "kiem-dao",
+        "name": "Kiếm đạo",
+        "original_name": null,
+        "refs": [
+            "sword",
+            "wuxia"
+        ],
+        "short_description": "Kiếm đạo là chủ đề dành cho các đoạn nói về học kiếm, giữ nguyên tắc và chọn cách dùng năng lực trước người khác.",
+        "description": "Một đường kiếm hay có thể được kể như kết quả của một đời sống, một điều học được hoặc một khoảnh khắc đổi cách nhìn. Chú ý bối cảnh để hiểu vì sao người viết dành chỗ cho luyện tập, đối thoại và cả việc dừng tay.",
+        "meta_description": "Kiếm đạo là chủ đề dành cho các đoạn nói về học kiếm, giữ nguyên tắc và chọn cách dùng năng lực trước người khác.",
+        "artwork_key": "plum",
+        "meta_title": "Kiếm đạo – Chủ đề văn chương",
+        "sort_order": 190,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tu-hanh",
+        "name": "Tu hành",
+        "original_name": null,
+        "refs": [
+            "wanginterview",
+            "will"
+        ],
+        "short_description": "Tu hành tập hợp những đoạn nhân vật rèn kỹ năng, tự xét cách sống và học các quy tắc của môi trường mình bước vào.",
+        "description": "Trong tiên hiệp, một lần tiến bộ có thể thay đổi nhiều thứ cùng lúc: sức mạnh, hiểu biết và quan hệ với người đi trước. Đọc cả những lần thất bại làm rõ việc học thường không diễn ra theo đường thẳng.",
+        "meta_description": "Tu hành tập hợp những đoạn nhân vật rèn kỹ năng, tự xét cách sống và học các quy tắc của môi trường mình bước vào.",
+        "artwork_key": "mist",
+        "meta_title": "Tu hành – Chủ đề văn chương",
+        "sort_order": 200,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "doc-sach",
+        "name": "Đọc sách",
+        "original_name": null,
+        "refs": [
+            "ethics",
+            "swordcast"
+        ],
+        "short_description": "Đọc sách trong văn học mở ra câu hỏi về việc hiểu lời người xưa, đem điều đọc được về thử với đời sống và học từ người khác.",
+        "description": "Một cuốn sách có thể kể sai điều nhân vật tưởng mình biết hoặc giúp họ đặt được câu hỏi mới. Việc cất sách, mở lại và đối thoại với người từng đọc nó cũng là những chi tiết đáng để ý.",
+        "meta_description": "Đọc sách trong văn học mở ra câu hỏi về việc hiểu lời người xưa, đem điều đọc được về thử với đời sống và học từ người khác.",
+        "artwork_key": "pine",
+        "meta_title": "Đọc sách – Chủ đề văn chương",
+        "sort_order": 210,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "giang-ho",
+        "name": "Giang hồ",
+        "original_name": "江湖",
+        "refs": [
+            "wuxia",
+            "snow"
+        ],
+        "short_description": "Giang hồ gọi tên một không gian xã hội trong võ hiệp, nơi danh tiếng, quan hệ, luật lệ ngầm và chuyện giữ lời tạo ra trật tự.",
+        "description": "Đọc giang hồ qua từng quán trọ, con đường và cuộc gặp giúp thấy nó được làm nên bởi người bình thường cũng như những kiếm khách có danh. Mỗi cộng đồng biết đến các quy tắc khác nhau và có cách xử lý tranh chấp riêng.",
+        "meta_description": "Giang hồ gọi tên một không gian xã hội trong võ hiệp, nơi danh tiếng, quan hệ, luật lệ ngầm và chuyện giữ lời tạo ra trật tự.",
+        "artwork_key": "mist",
+        "meta_title": "Giang hồ – Chủ đề văn chương",
+        "sort_order": 220,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "sinh-tu",
+        "name": "Sinh tử",
+        "original_name": null,
+        "refs": [
+            "buddhist",
+            "chendong"
+        ],
+        "short_description": "Sinh tử tập hợp những đoạn đối diện sự hữu hạn, vượt qua hiểm nguy hoặc suy nghĩ về điều còn lại sau một mất mát.",
+        "description": "Một biến cố sống chết có thể thay đổi mục tiêu và cách đối xử của người còn sống. Thay vì chỉ đọc mức độ hiểm nguy, hãy xem nhân vật mới nhận ra điều gì vừa trở nên cấp thiết.",
+        "meta_description": "Sinh tử tập hợp những đoạn đối diện sự hữu hạn, vượt qua hiểm nguy hoặc suy nghĩ về điều còn lại sau một mất mát.",
+        "artwork_key": "river",
+        "meta_title": "Sinh tử – Chủ đề văn chương",
+        "sort_order": 230,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nghich-thien",
+        "name": "Nghịch thiên",
+        "original_name": null,
+        "refs": [
+            "ergen",
+            "dao"
+        ],
+        "short_description": "Nghịch thiên gợi những tình thế nhân vật đứng trước một trật tự được xem là đã định và thử tìm một lựa chọn khác.",
+        "description": "Đọc kiểu tình thế này có thể bắt đầu bằng việc gọi tên giới hạn. Giới hạn đến từ thế giới truyện, từ niềm tin của nhân vật hay từ lời của một người có quyền? Tách các khả năng ấy giúp thấy điều gì thực sự bị thách thức.",
+        "meta_description": "Nghịch thiên gợi những tình thế nhân vật đứng trước một trật tự được xem là đã định và thử tìm một lựa chọn khác.",
+        "artwork_key": "pine",
+        "meta_title": "Nghịch thiên – Chủ đề văn chương",
+        "sort_order": 240,
+        "catalog_status": "published"
+    }
+]

@@ -1,0 +1,1483 @@
+{
+  "kiem-lai": {
+    "work_slug": "kiem-lai",
+    "work_title": "Kiếm Lai",
+    "original_name": "剑来",
+    "author_slug": "phong-hoa-hi-chu-hau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "sword"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Kiếm Lai phong hoa hi chu hau phân tích tác phẩm",
+      "zh": "剑来 作者 官方 简介 出版",
+      "en": "剑来 official publisher novel"
+    },
+    "database": {
+      "id": 1,
+      "title": "Kiếm Lai",
+      "original_name": "剑来",
+      "author_slug": "phong-hoa-hi-chu-hau",
+      "characters": [
+        {
+          "slug": "tran-binh-an",
+          "name": "Trần Bình An",
+          "original_name": "陈平安"
+        },
+        {
+          "slug": "ninh-dieu",
+          "name": "Ninh Diêu",
+          "original_name": "宁姚"
+        },
+        {
+          "slug": "te-tinh-xuan",
+          "name": "Tề Tĩnh Xuân",
+          "original_name": "齐静春"
+        },
+        {
+          "slug": "thoi-sam",
+          "name": "Thôi Sàm",
+          "original_name": "崔瀺"
+        },
+        {
+          "slug": "luc-tram",
+          "name": "Lục Trầm",
+          "original_name": "陆沉"
+        },
+        {
+          "slug": "a-luong",
+          "name": "A Lương",
+          "original_name": "阿良"
+        },
+        {
+          "slug": "tran-thanh-do",
+          "name": "Trần Thanh Đô",
+          "original_name": "陈清都"
+        }
+      ],
+      "total": 51,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 50
+    }
+  },
+  "tuyet-trung-han-dao-hanh": {
+    "work_slug": "tuyet-trung-han-dao-hanh",
+    "work_title": "Tuyết Trung Hãn Đao Hành",
+    "original_name": "雪中悍刀行",
+    "author_slug": "phong-hoa-hi-chu-hau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "snow",
+      "fengtalk"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Tuyết Trung Hãn Đao Hành phong hoa hi chu hau phân tích tác phẩm",
+      "zh": "雪中悍刀行 作者 官方 简介 出版",
+      "en": "雪中悍刀行 official publisher novel"
+    },
+    "database": {
+      "id": 2,
+      "title": "Tuyết Trung Hãn Đao Hành",
+      "original_name": "雪中悍刀行",
+      "author_slug": "phong-hoa-hi-chu-hau",
+      "characters": [
+        {
+          "slug": "tu-phuong-nien",
+          "name": "Từ Phượng Niên",
+          "original_name": "徐凤年"
+        },
+        {
+          "slug": "ly-thuan-cuong",
+          "name": "Lý Thuần Cương",
+          "original_name": "李淳罡"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "tran-nhi-cau-dich-yeu-nghiet-nhan-sinh": {
+    "work_slug": "tran-nhi-cau-dich-yeu-nghiet-nhan-sinh",
+    "work_title": "Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh",
+    "original_name": "陈二狗的妖孽人生",
+    "author_slug": "phong-hoa-hi-chu-hau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "feng",
+      "fengtalk"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh phong hoa hi chu hau phân tích tác phẩm",
+      "zh": "陈二狗的妖孽人生 作者 官方 简介 出版",
+      "en": "陈二狗的妖孽人生 official publisher novel"
+    },
+    "database": {
+      "id": 3,
+      "title": "Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh",
+      "original_name": "陈二狗的妖孽人生",
+      "author_slug": "phong-hoa-hi-chu-hau",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "co-chan-nhan": {
+    "work_slug": "co-chan-nhan",
+    "work_title": "Cổ Chân Nhân",
+    "original_name": "蛊真人",
+    "author_slug": "co-chan-nhan",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "gu"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Cổ Chân Nhân co chan nhan phân tích tác phẩm",
+      "zh": "蛊真人 作者 官方 简介 出版",
+      "en": "Reverend Insanity official publisher novel"
+    },
+    "database": {
+      "id": 4,
+      "title": "Cổ Chân Nhân",
+      "original_name": "蛊真人",
+      "author_slug": "co-chan-nhan",
+      "characters": [
+        {
+          "slug": "phuong-nguyen",
+          "name": "Phương Nguyên",
+          "original_name": "方源"
+        },
+        {
+          "slug": "bach-ngung-bang",
+          "name": "Bạch Ngưng Băng",
+          "original_name": "白凝冰"
+        },
+        {
+          "slug": "phuong-chinh",
+          "name": "Phương Chính",
+          "original_name": "古月方正"
+        }
+      ],
+      "total": 51,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 50
+    }
+  },
+  "tien-cong-khai-vat": {
+    "work_slug": "tien-cong-khai-vat",
+    "work_title": "Tiên Công Khai Vật",
+    "original_name": "仙工开物",
+    "author_slug": "co-chan-nhan",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "craft"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Tiên Công Khai Vật co chan nhan phân tích tác phẩm",
+      "zh": "仙工开物 作者 官方 简介 出版",
+      "en": "仙工开物 official publisher novel"
+    },
+    "database": {
+      "id": 5,
+      "title": "Tiên Công Khai Vật",
+      "original_name": "仙工开物",
+      "author_slug": "co-chan-nhan",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "tien-nghich": {
+    "work_slug": "tien-nghich",
+    "work_title": "Tiên Nghịch",
+    "original_name": "仙逆",
+    "author_slug": "nhi-can",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "ergen",
+      "will"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Tiên Nghịch nhi can phân tích tác phẩm",
+      "zh": "仙逆 作者 官方 简介 出版",
+      "en": "仙逆 official publisher novel"
+    },
+    "database": {
+      "id": 6,
+      "title": "Tiên Nghịch",
+      "original_name": "仙逆",
+      "author_slug": "nhi-can",
+      "characters": [
+        {
+          "slug": "vuong-lam",
+          "name": "Vương Lâm",
+          "original_name": "王林"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "cau-ma": {
+    "work_slug": "cau-ma",
+    "work_title": "Cầu Ma",
+    "original_name": "求魔",
+    "author_slug": "nhi-can",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "truth",
+      "ergen"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Cầu Ma nhi can phân tích tác phẩm",
+      "zh": "求魔 作者 官方 简介 出版",
+      "en": "求魔 official publisher novel"
+    },
+    "database": {
+      "id": 7,
+      "title": "Cầu Ma",
+      "original_name": "求魔",
+      "author_slug": "nhi-can",
+      "characters": [
+        {
+          "slug": "to-minh",
+          "name": "Tô Minh",
+          "original_name": "苏铭"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "nga-duc-phong-thien": {
+    "work_slug": "nga-duc-phong-thien",
+    "work_title": "Ngã Dục Phong Thiên",
+    "original_name": "我欲封天",
+    "author_slug": "nhi-can",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "heaven",
+      "ergen"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Ngã Dục Phong Thiên nhi can phân tích tác phẩm",
+      "zh": "我欲封天 作者 官方 简介 出版",
+      "en": "我欲封天 official publisher novel"
+    },
+    "database": {
+      "id": 8,
+      "title": "Ngã Dục Phong Thiên",
+      "original_name": "我欲封天",
+      "author_slug": "nhi-can",
+      "characters": [
+        {
+          "slug": "manh-hao",
+          "name": "Mạnh Hạo",
+          "original_name": "孟浩"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "nhat-niem-vinh-hang": {
+    "work_slug": "nhat-niem-vinh-hang",
+    "work_title": "Nhất Niệm Vĩnh Hằng",
+    "original_name": "一念永恒",
+    "author_slug": "nhi-can",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "will",
+      "ergen"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Nhất Niệm Vĩnh Hằng nhi can phân tích tác phẩm",
+      "zh": "一念永恒 作者 官方 简介 出版",
+      "en": "一念永恒 official publisher novel"
+    },
+    "database": {
+      "id": 9,
+      "title": "Nhất Niệm Vĩnh Hằng",
+      "original_name": "一念永恒",
+      "author_slug": "nhi-can",
+      "characters": [
+        {
+          "slug": "bach-tieu-thuan",
+          "name": "Bạch Tiểu Thuần",
+          "original_name": "白小纯"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "tuong-da": {
+    "work_slug": "tuong-da",
+    "work_title": "Tương Dạ",
+    "original_name": "将夜",
+    "author_slug": "mieu-ni",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "mao",
+      "maobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Tương Dạ mieu ni phân tích tác phẩm",
+      "zh": "将夜 作者 官方 简介 出版",
+      "en": "将夜 official publisher novel"
+    },
+    "database": {
+      "id": 10,
+      "title": "Tương Dạ",
+      "original_name": "将夜",
+      "author_slug": "mieu-ni",
+      "characters": [
+        {
+          "slug": "ninh-khuyet",
+          "name": "Ninh Khuyết",
+          "original_name": "宁缺"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "trach-thien-ky": {
+    "work_slug": "trach-thien-ky",
+    "work_title": "Trạch Thiên Ký",
+    "original_name": "择天记",
+    "author_slug": "mieu-ni",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "mao",
+      "maobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Trạch Thiên Ký mieu ni phân tích tác phẩm",
+      "zh": "择天记 作者 官方 简介 出版",
+      "en": "择天记 official publisher novel"
+    },
+    "database": {
+      "id": 11,
+      "title": "Trạch Thiên Ký",
+      "original_name": "择天记",
+      "author_slug": "mieu-ni",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "khanh-du-nien": {
+    "work_slug": "khanh-du-nien",
+    "work_title": "Khánh Dư Niên",
+    "original_name": "庆余年",
+    "author_slug": "mieu-ni",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "mao",
+      "maobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Khánh Dư Niên mieu ni phân tích tác phẩm",
+      "zh": "庆余年 作者 官方 简介 出版",
+      "en": "庆余年 official publisher novel"
+    },
+    "database": {
+      "id": 12,
+      "title": "Khánh Dư Niên",
+      "original_name": "庆余年",
+      "author_slug": "mieu-ni",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "chu-tuoc-ky": {
+    "work_slug": "chu-tuoc-ky",
+    "work_title": "Chu Tước Ký",
+    "original_name": "朱雀记",
+    "author_slug": "mieu-ni",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "mao",
+      "maobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Chu Tước Ký mieu ni phân tích tác phẩm",
+      "zh": "朱雀记 作者 官方 简介 出版",
+      "en": "朱雀记 official publisher novel"
+    },
+    "database": {
+      "id": 13,
+      "title": "Chu Tước Ký",
+      "original_name": "朱雀记",
+      "author_slug": "mieu-ni",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "than-mo": {
+    "work_slug": "than-mo",
+    "work_title": "Thần Mộ",
+    "original_name": "神墓",
+    "author_slug": "than-dong",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "chendong"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Thần Mộ than dong phân tích tác phẩm",
+      "zh": "神墓 作者 官方 简介 出版",
+      "en": "神墓 official publisher novel"
+    },
+    "database": {
+      "id": 14,
+      "title": "Thần Mộ",
+      "original_name": "神墓",
+      "author_slug": "than-dong",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "gia-thien": {
+    "work_slug": "gia-thien",
+    "work_title": "Già Thiên",
+    "original_name": "遮天",
+    "author_slug": "than-dong",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "chendong"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Già Thiên than dong phân tích tác phẩm",
+      "zh": "遮天 作者 官方 简介 出版",
+      "en": "遮天 official publisher novel"
+    },
+    "database": {
+      "id": 15,
+      "title": "Già Thiên",
+      "original_name": "遮天",
+      "author_slug": "than-dong",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "hoan-my-the-gioi": {
+    "work_slug": "hoan-my-the-gioi",
+    "work_title": "Hoàn Mỹ Thế Giới",
+    "original_name": "完美世界",
+    "author_slug": "than-dong",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "chendong"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Hoàn Mỹ Thế Giới than dong phân tích tác phẩm",
+      "zh": "完美世界 作者 官方 简介 出版",
+      "en": "完美世界 official publisher novel"
+    },
+    "database": {
+      "id": 16,
+      "title": "Hoàn Mỹ Thế Giới",
+      "original_name": "完美世界",
+      "author_slug": "than-dong",
+      "characters": [
+        {
+          "slug": "thach-hao",
+          "name": "Thạch Hạo",
+          "original_name": "石昊"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "thanh-khu": {
+    "work_slug": "thanh-khu",
+    "work_title": "Thánh Khư",
+    "original_name": "圣墟",
+    "author_slug": "than-dong",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "chendong"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Thánh Khư than dong phân tích tác phẩm",
+      "zh": "圣墟 作者 官方 简介 出版",
+      "en": "圣墟 official publisher novel"
+    },
+    "database": {
+      "id": 17,
+      "title": "Thánh Khư",
+      "original_name": "圣墟",
+      "author_slug": "than-dong",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "dau-pha-thuong-khung": {
+    "work_slug": "dau-pha-thuong-khung",
+    "work_title": "Đấu Phá Thương Khung",
+    "original_name": "斗破苍穹",
+    "author_slug": "thien-tam-tho-dau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "potato",
+      "potatobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Đấu Phá Thương Khung thien tam tho dau phân tích tác phẩm",
+      "zh": "斗破苍穹 作者 官方 简介 出版",
+      "en": "斗破苍穹 official publisher novel"
+    },
+    "database": {
+      "id": 18,
+      "title": "Đấu Phá Thương Khung",
+      "original_name": "斗破苍穹",
+      "author_slug": "thien-tam-tho-dau",
+      "characters": [
+        {
+          "slug": "tieu-viem",
+          "name": "Tiêu Viêm",
+          "original_name": "萧炎"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "vu-dong-can-khon": {
+    "work_slug": "vu-dong-can-khon",
+    "work_title": "Vũ Động Càn Khôn",
+    "original_name": "武动乾坤",
+    "author_slug": "thien-tam-tho-dau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "potato",
+      "potatobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Vũ Động Càn Khôn thien tam tho dau phân tích tác phẩm",
+      "zh": "武动乾坤 作者 官方 简介 出版",
+      "en": "武动乾坤 official publisher novel"
+    },
+    "database": {
+      "id": 19,
+      "title": "Vũ Động Càn Khôn",
+      "original_name": "武动乾坤",
+      "author_slug": "thien-tam-tho-dau",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "dai-chua-te": {
+    "work_slug": "dai-chua-te",
+    "work_title": "Đại Chúa Tể",
+    "original_name": "大主宰",
+    "author_slug": "thien-tam-tho-dau",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "potato",
+      "potatobooks"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Đại Chúa Tể thien tam tho dau phân tích tác phẩm",
+      "zh": "大主宰 作者 官方 简介 出版",
+      "en": "大主宰 official publisher novel"
+    },
+    "database": {
+      "id": 20,
+      "title": "Đại Chúa Tể",
+      "original_name": "大主宰",
+      "author_slug": "thien-tam-tho-dau",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "pham-nhan-tu-tien": {
+    "work_slug": "pham-nhan-tu-tien",
+    "work_title": "Phàm Nhân Tu Tiên",
+    "original_name": "凡人修仙传",
+    "author_slug": "vong-ngu",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "wangyu"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Phàm Nhân Tu Tiên vong ngu phân tích tác phẩm",
+      "zh": "凡人修仙传 作者 官方 简介 出版",
+      "en": "凡人修仙传 official publisher novel"
+    },
+    "database": {
+      "id": 21,
+      "title": "Phàm Nhân Tu Tiên",
+      "original_name": "凡人修仙传",
+      "author_slug": "vong-ngu",
+      "characters": [
+        {
+          "slug": "han-lap",
+          "name": "Hàn Lập",
+          "original_name": "韩立"
+        }
+      ],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "ma-thien-ky": {
+    "work_slug": "ma-thien-ky",
+    "work_title": "Ma Thiên Ký",
+    "original_name": "魔天记",
+    "author_slug": "vong-ngu",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "wangyu"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Ma Thiên Ký vong ngu phân tích tác phẩm",
+      "zh": "魔天记 作者 官方 简介 出版",
+      "en": "魔天记 official publisher novel"
+    },
+    "database": {
+      "id": 22,
+      "title": "Ma Thiên Ký",
+      "original_name": "魔天记",
+      "author_slug": "vong-ngu",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "huyen-gioi-chi-mon": {
+    "work_slug": "huyen-gioi-chi-mon",
+    "work_title": "Huyền Giới Chi Môn",
+    "original_name": "玄界之门",
+    "author_slug": "vong-ngu",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "wangyu"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Huyền Giới Chi Môn vong ngu phân tích tác phẩm",
+      "zh": "玄界之门 作者 官方 简介 出版",
+      "en": "玄界之门 official publisher novel"
+    },
+    "database": {
+      "id": 23,
+      "title": "Huyền Giới Chi Môn",
+      "original_name": "玄界之门",
+      "author_slug": "vong-ngu",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "quy-bi-chi-chu": {
+    "work_slug": "quy-bi-chi-chu",
+    "work_title": "Quỷ Bí Chi Chủ",
+    "original_name": "诡秘之主",
+    "author_slug": "ai-tiem-thuy-dich-o-tac",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "squid"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Quỷ Bí Chi Chủ ai tiem thuy dich o tac phân tích tác phẩm",
+      "zh": "诡秘之主 作者 官方 简介 出版",
+      "en": "诡秘之主 official publisher novel"
+    },
+    "database": {
+      "id": 24,
+      "title": "Quỷ Bí Chi Chủ",
+      "original_name": "诡秘之主",
+      "author_slug": "ai-tiem-thuy-dich-o-tac",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "nhat-the-chi-ton": {
+    "work_slug": "nhat-the-chi-ton",
+    "work_title": "Nhất Thế Chi Tôn",
+    "original_name": "一世之尊",
+    "author_slug": "ai-tiem-thuy-dich-o-tac",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "squid"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Nhất Thế Chi Tôn ai tiem thuy dich o tac phân tích tác phẩm",
+      "zh": "一世之尊 作者 官方 简介 出版",
+      "en": "一世之尊 official publisher novel"
+    },
+    "database": {
+      "id": 25,
+      "title": "Nhất Thế Chi Tôn",
+      "original_name": "一世之尊",
+      "author_slug": "ai-tiem-thuy-dich-o-tac",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "truong-da-du-hoa": {
+    "work_slug": "truong-da-du-hoa",
+    "work_title": "Trường Dạ Dư Hỏa",
+    "original_name": "长夜余火",
+    "author_slug": "ai-tiem-thuy-dich-o-tac",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "squid"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Trường Dạ Dư Hỏa ai tiem thuy dich o tac phân tích tác phẩm",
+      "zh": "长夜余火 作者 官方 简介 出版",
+      "en": "长夜余火 official publisher novel"
+    },
+    "database": {
+      "id": 26,
+      "title": "Trường Dạ Dư Hỏa",
+      "original_name": "长夜余火",
+      "author_slug": "ai-tiem-thuy-dich-o-tac",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "tinh-than-bien": {
+    "work_slug": "tinh-than-bien",
+    "work_title": "Tinh Thần Biến",
+    "original_name": "星辰变",
+    "author_slug": "nga-cat-tay-hong-thi",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "tomato"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Tinh Thần Biến nga cat tay hong thi phân tích tác phẩm",
+      "zh": "星辰变 作者 官方 简介 出版",
+      "en": "星辰变 official publisher novel"
+    },
+    "database": {
+      "id": 27,
+      "title": "Tinh Thần Biến",
+      "original_name": "星辰变",
+      "author_slug": "nga-cat-tay-hong-thi",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "ban-long": {
+    "work_slug": "ban-long",
+    "work_title": "Bàn Long",
+    "original_name": "盘龙",
+    "author_slug": "nga-cat-tay-hong-thi",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "tomato"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Bàn Long nga cat tay hong thi phân tích tác phẩm",
+      "zh": "盘龙 作者 官方 简介 出版",
+      "en": "盘龙 official publisher novel"
+    },
+    "database": {
+      "id": 28,
+      "title": "Bàn Long",
+      "original_name": "盘龙",
+      "author_slug": "nga-cat-tay-hong-thi",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "thon-phe-tinh-khong": {
+    "work_slug": "thon-phe-tinh-khong",
+    "work_title": "Thôn Phệ Tinh Không",
+    "original_name": "吞噬星空",
+    "author_slug": "nga-cat-tay-hong-thi",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "tomato"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Thôn Phệ Tinh Không nga cat tay hong thi phân tích tác phẩm",
+      "zh": "吞噬星空 作者 官方 简介 出版",
+      "en": "吞噬星空 official publisher novel"
+    },
+    "database": {
+      "id": 29,
+      "title": "Thôn Phệ Tinh Không",
+      "original_name": "吞噬星空",
+      "author_slug": "nga-cat-tay-hong-thi",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "ngao-the-cuu-trong-thien": {
+    "work_slug": "ngao-the-cuu-trong-thien",
+    "work_title": "Ngạo Thế Cửu Trọng Thiên",
+    "original_name": "傲世九重天",
+    "author_slug": "phong-lang-thien-ha",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "ling"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Ngạo Thế Cửu Trọng Thiên phong lang thien ha phân tích tác phẩm",
+      "zh": "傲世九重天 作者 官方 简介 出版",
+      "en": "傲世九重天 official publisher novel"
+    },
+    "database": {
+      "id": 30,
+      "title": "Ngạo Thế Cửu Trọng Thiên",
+      "original_name": "傲世九重天",
+      "author_slug": "phong-lang-thien-ha",
+      "characters": [],
+      "total": 1,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 0
+    }
+  },
+  "van-co-chi-ton": {
+    "work_slug": "van-co-chi-ton",
+    "work_title": "Vạn Cổ Chí Tôn",
+    "original_name": "万古至尊",
+    "author_slug": "thai-nhat-sinh-thuy",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 1,
+    "verified_count": 0,
+    "public_domain_count": 0,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 1,
+    "source_ids": [
+      "eternal-supreme"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 99 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Vạn Cổ Chí Tôn thai nhat sinh thuy phân tích tác phẩm",
+      "zh": "万古至尊 作者 官方 简介 出版",
+      "en": "The Eternal Supreme official publisher novel"
+    },
+    "database": {
+      "id": 31,
+      "title": "Vạn Cổ Chí Tôn",
+      "original_name": null,
+      "author_slug": "thai-nhat-sinh-thuy",
+      "characters": [
+        {
+          "slug": "ly-van-tieu",
+          "name": "Lý Vân Tiêu",
+          "original_name": null
+        }
+      ],
+      "total": 51,
+      "verified": 0,
+      "unverified": 0,
+      "demo": 50
+    }
+  },
+  "truyen-kieu": {
+    "work_slug": "truyen-kieu",
+    "work_title": "Truyện Kiều",
+    "original_name": "Đoạn trường tân thanh",
+    "author_slug": "nguyen-du",
+    "target_min": 100,
+    "target_max": 200,
+    "current_count": 2,
+    "verified_count": 1,
+    "public_domain_count": 1,
+    "translation_count": 0,
+    "paraphrase_count": 0,
+    "editorial_count": 1,
+    "unverified_count": 0,
+    "source_count": 2,
+    "source_ids": [
+      "kieu-nom-foundation",
+      "kieu-1866"
+    ],
+    "duplicate_count": 0,
+    "rejected_count": 0,
+    "status": "editing",
+    "last_researched_at": "2026-12-03",
+    "remaining_tasks": [
+      "Kiểm tra thêm ấn bản và quyền sử dụng; còn 98 bản ghi để đạt định mức 100."
+    ],
+    "search_queue": {
+      "vi": "Truyện Kiều nguyen du phân tích tác phẩm",
+      "zh": "Đoạn trường tân thanh 作者 官方 简介 出版",
+      "en": "Đoạn trường tân thanh official publisher novel"
+    },
+    "database": {
+      "id": 32,
+      "title": "Truyện Kiều",
+      "original_name": null,
+      "author_slug": "nguyen-du",
+      "characters": [
+        {
+          "slug": "thuy-kieu",
+          "name": "Thúy Kiều",
+          "original_name": null
+        }
+      ],
+      "total": 4,
+      "verified": 3,
+      "unverified": 0,
+      "demo": 0
+    }
+  }
+}

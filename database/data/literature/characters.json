@@ -1,0 +1,330 @@
+[
+    {
+        "slug": "tran-binh-an",
+        "name": "Trần Bình An",
+        "original_name": "陈平安",
+        "refs": [
+            "sword",
+            "swordcast"
+        ],
+        "short_description": "Trần Bình An là nhân vật trung tâm của Kiếm Lai. Từ một thiếu niên làm gốm, anh bước vào hành trình gặp gỡ những người có cách sống rất khác nhau.",
+        "description": "Xuất phát điểm nghề gốm giúp người đọc hiểu vì sao truyện dành thời gian cho thao tác nhỏ, nhịp làm việc và chuyện giữ lời. Khi nhân vật đi xa, những thói quen học ở trấn phải được thử trong môi trường mới.",
+        "meta_description": "Trần Bình An là nhân vật trung tâm của Kiếm Lai. Từ một thiếu niên làm gốm, anh bước vào hành trình gặp gỡ những người có cách sống rất khác nhau.",
+        "work": "kiem-lai",
+        "artwork_key": "mist",
+        "meta_title": "Trần Bình An – Hồ sơ nhân vật văn học",
+        "sort_order": 10,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ninh-dieu",
+        "name": "Ninh Diêu",
+        "original_name": "宁姚",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "Ninh Diêu là kiếm tu gắn với Kiếm Khí Trường Thành. Những cuộc gặp với Trần Bình An cho thấy hai người đến từ hai môi trường rất khác nhau.",
+        "description": "Có thể đọc nhân vật từ sự độc lập trong lựa chọn và cách hành động trực tiếp. Bối cảnh của Ninh Diêu còn mở ra một góc nhìn riêng về cộng đồng kiếm tu, ngoài hành trình của nhân vật chính.",
+        "meta_description": "Ninh Diêu là kiếm tu gắn với Kiếm Khí Trường Thành. Những cuộc gặp với Trần Bình An cho thấy hai người đến từ hai môi trường rất khác nhau.",
+        "work": "kiem-lai",
+        "artwork_key": "river",
+        "meta_title": "Ninh Diêu – Hồ sơ nhân vật văn học",
+        "sort_order": 20,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "te-tinh-xuan",
+        "name": "Tề Tĩnh Xuân",
+        "original_name": "齐静春",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "Tề Tĩnh Xuân xuất hiện ở giai đoạn câu chuyện gắn với trấn nhỏ. Vai trò người dạy học giúp nối các cảnh đời thường với những tranh luận về trách nhiệm.",
+        "description": "Đọc các cảnh có Tề Tĩnh Xuân có thể bắt đầu từ cách một người thầy ứng xử với người trẻ và với luật lệ chung. Phần này giữ ở vai trò mở đầu, cùng bối cảnh người đọc gặp ông trong truyện.",
+        "meta_description": "Tề Tĩnh Xuân xuất hiện ở giai đoạn câu chuyện gắn với trấn nhỏ. Vai trò người dạy học giúp nối các cảnh đời thường với những tranh luận về trách nhiệm.",
+        "work": "kiem-lai",
+        "artwork_key": "river",
+        "meta_title": "Tề Tĩnh Xuân – Hồ sơ nhân vật văn học",
+        "sort_order": 30,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thoi-sam",
+        "name": "Thôi Sàm",
+        "original_name": "崔瀺",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "Thôi Sàm gắn với Đại Ly và là một nhân vật quan trọng khi Kiếm Lai mở rộng từ trấn nhỏ đến những quyết sách có tầm ảnh hưởng lớn.",
+        "description": "Khác với những nhân vật được nhìn trước hết từ đường kiếm, Thôi Sàm có thể được đọc qua cách hoạch định, tổ chức và cân nhắc cái giá của một kế hoạch. Việc nhiều người chịu tác động làm cho những phương án ấy đáng đọc dưới góc độ trách nhiệm.",
+        "meta_description": "Thôi Sàm gắn với Đại Ly và là một nhân vật quan trọng khi Kiếm Lai mở rộng từ trấn nhỏ đến những quyết sách có tầm ảnh hưởng lớn.",
+        "work": "kiem-lai",
+        "artwork_key": "plum",
+        "meta_title": "Thôi Sàm – Hồ sơ nhân vật văn học",
+        "sort_order": 40,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "luc-tram",
+        "name": "Lục Trầm",
+        "original_name": "陆沉",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "Lục Trầm là một nhân vật thuộc mạch Đạo môn trong Kiếm Lai. Sự xuất hiện của ông ở chặng đầu góp phần nối trấn nhỏ với thế giới rộng hơn.",
+        "description": "Nhân vật thường đem vào câu chuyện một cách nhìn khác với những người sống lâu năm ở trấn. Có thể chú ý sự chênh lệch về hiểu biết giữa ông, những người ông gặp và độc giả ở từng thời điểm.",
+        "meta_description": "Lục Trầm là một nhân vật thuộc mạch Đạo môn trong Kiếm Lai. Sự xuất hiện của ông ở chặng đầu góp phần nối trấn nhỏ với thế giới rộng hơn.",
+        "work": "kiem-lai",
+        "artwork_key": "pine",
+        "meta_title": "Lục Trầm – Hồ sơ nhân vật văn học",
+        "sort_order": 50,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "a-luong",
+        "name": "A Lương",
+        "original_name": "阿良",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "A Lương là kiếm tu trong Kiếm Lai. Nhân vật được nhận diện qua những chặng đồng hành và qua bối cảnh gắn với Kiếm Khí Trường Thành.",
+        "description": "Đọc A Lương từ các cuộc gặp giúp thấy lời nói, hành động và danh tiếng có thể tạo những ấn tượng khác nhau. Sự tương phản này góp phần làm rõ cách truyện dùng giang hồ như nơi thử cách người ta đánh giá nhau.",
+        "meta_description": "A Lương là kiếm tu trong Kiếm Lai. Nhân vật được nhận diện qua những chặng đồng hành và qua bối cảnh gắn với Kiếm Khí Trường Thành.",
+        "work": "kiem-lai",
+        "artwork_key": "pine",
+        "meta_title": "A Lương – Hồ sơ nhân vật văn học",
+        "sort_order": 60,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tran-thanh-do",
+        "name": "Trần Thanh Đô",
+        "original_name": "陈清都",
+        "refs": [
+            "swordcast"
+        ],
+        "short_description": "Trần Thanh Đô gắn với Kiếm Khí Trường Thành. Ông giúp người đọc nhìn bối cảnh kiếm tu từ góc độ của người đã đi qua nhiều biến động.",
+        "description": "Nhân vật có ý nghĩa khi đặt bên cạnh những kiếm tu trẻ hơn. Cùng một nơi chốn, người vừa đến và người đã sống với nó lâu năm mang những thước đo khác nhau về trách nhiệm và việc giữ gìn cộng đồng.",
+        "meta_description": "Trần Thanh Đô gắn với Kiếm Khí Trường Thành. Ông giúp người đọc nhìn bối cảnh kiếm tu từ góc độ của người đã đi qua nhiều biến động.",
+        "work": "kiem-lai",
+        "artwork_key": "pine",
+        "meta_title": "Trần Thanh Đô – Hồ sơ nhân vật văn học",
+        "sort_order": 70,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "phuong-nguyen",
+        "name": "Phương Nguyên",
+        "original_name": "方源",
+        "refs": [
+            "gu"
+        ],
+        "short_description": "Phương Nguyên là nhân vật trung tâm của Cổ Chân Nhân. Việc trở về quá khứ cho anh ký ức vượt trước những người cùng thời, cùng cơ hội thử lựa chọn khác.",
+        "description": "Điểm nhìn theo Phương Nguyên giúp người đọc thấy lập luận và lợi ích trong mỗi quyết định. Sự nhất quán về mục tiêu là một đặc điểm để phân tích nhân vật; các quyết định cụ thể vẫn cần được đọc trong bối cảnh của truyện.",
+        "meta_description": "Phương Nguyên là nhân vật trung tâm của Cổ Chân Nhân. Việc trở về quá khứ cho anh ký ức vượt trước những người cùng thời, cùng cơ hội thử lựa chọn khác.",
+        "work": "co-chan-nhan",
+        "artwork_key": "plum",
+        "meta_title": "Phương Nguyên – Hồ sơ nhân vật văn học",
+        "sort_order": 80,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "bach-ngung-bang",
+        "name": "Bạch Ngưng Băng",
+        "original_name": "白凝冰",
+        "refs": [
+            "gu",
+            "bai"
+        ],
+        "short_description": "Bạch Ngưng Băng là một nhân vật thuộc mạch mở đầu của Cổ Chân Nhân, gắn với Bạch gia và có những lần đối đầu, gặp gỡ với Phương Nguyên.",
+        "description": "Sự xuất hiện của Bạch Ngưng Băng đưa vào truyện những mục tiêu khác với nhân vật chính. Độc giả có thể quan sát cách lợi ích trước mắt đổi khác khi mỗi người đánh giá lại giới hạn và cơ hội mình có.",
+        "meta_description": "Bạch Ngưng Băng là một nhân vật thuộc mạch mở đầu của Cổ Chân Nhân, gắn với Bạch gia và có những lần đối đầu, gặp gỡ với Phương Nguyên.",
+        "work": "co-chan-nhan",
+        "artwork_key": "river",
+        "meta_title": "Bạch Ngưng Băng – Hồ sơ nhân vật văn học",
+        "sort_order": 90,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "phuong-chinh",
+        "name": "Phương Chính",
+        "original_name": "古月方正",
+        "refs": [
+            "gu",
+            "fang"
+        ],
+        "short_description": "Cổ Nguyệt Phương Chính là em song sinh của Phương Nguyên. Hai anh em có điểm xuất phát chung nhưng nhận được kỳ vọng và sự đánh giá khác nhau.",
+        "description": "Quan hệ anh em là một cách đọc về sức nặng của kỳ vọng gia tộc, nhất là ở phần mở đầu. Đặt hai người cạnh nhau giúp phân biệt điều kiện được trao, cơ hội tự tạo và cách mỗi người cảm nhận vị trí của mình.",
+        "meta_description": "Cổ Nguyệt Phương Chính là em song sinh của Phương Nguyên. Hai anh em có điểm xuất phát chung nhưng nhận được kỳ vọng và sự đánh giá khác nhau.",
+        "work": "co-chan-nhan",
+        "artwork_key": "river",
+        "meta_title": "Phương Chính – Hồ sơ nhân vật văn học",
+        "sort_order": 100,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "vuong-lam",
+        "name": "Vương Lâm",
+        "original_name": "王林",
+        "refs": [
+            "will",
+            "ergen"
+        ],
+        "short_description": "Vương Lâm là nhân vật chính của Tiên Nghịch. Hành trình bắt đầu từ một người ít lợi thế rồi đi qua nhiều thử thách làm thay đổi cách anh nhìn đời.",
+        "description": "Có thể đọc Vương Lâm qua những điểm giao giữa đời thường và chuyện tu luyện. Điều quan trọng là cách kinh nghiệm dần trở thành một thước đo mới, thay vì chỉ đếm những mức tiến bộ hay cuộc đọ sức.",
+        "meta_description": "Vương Lâm là nhân vật chính của Tiên Nghịch. Hành trình bắt đầu từ một người ít lợi thế rồi đi qua nhiều thử thách làm thay đổi cách anh nhìn đời.",
+        "work": "tien-nghich",
+        "artwork_key": "pine",
+        "meta_title": "Vương Lâm – Hồ sơ nhân vật văn học",
+        "sort_order": 110,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "to-minh",
+        "name": "Tô Minh",
+        "original_name": "苏铭",
+        "refs": [
+            "truth"
+        ],
+        "short_description": "Tô Minh là nhân vật trung tâm của Cầu Ma. Những điều được truyền lại về quê hương và bản thân đặt ra các câu hỏi anh phải đi xa mới có thể kiểm tra.",
+        "description": "Trong mạch truyện này, ký ức không chỉ giúp nhớ mà còn chi phối cách nhân vật đặt câu hỏi. Theo dõi những lần Tô Minh gặp thông tin không khớp với điều từng tin là một cách tiếp cận câu chuyện ít tiết lộ diễn biến.",
+        "meta_description": "Tô Minh là nhân vật trung tâm của Cầu Ma. Những điều được truyền lại về quê hương và bản thân đặt ra các câu hỏi anh phải đi xa mới có thể kiểm tra.",
+        "work": "cau-ma",
+        "artwork_key": "pine",
+        "meta_title": "Tô Minh – Hồ sơ nhân vật văn học",
+        "sort_order": 120,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "manh-hao",
+        "name": "Mạnh Hạo",
+        "original_name": "孟浩",
+        "refs": [
+            "heaven"
+        ],
+        "short_description": "Mạnh Hạo xuất hiện từ những chương đầu của Ngã Dục Phong Thiên với xuất thân nho sinh. Thói quen quan sát tiếp tục theo anh vào môi trường tu luyện.",
+        "description": "Sự chuyển đổi môi trường làm lộ khác biệt giữa tri thức học được bằng sách và những quy tắc phải hiểu bằng trải nghiệm. Nhân vật thích hợp để đọc những tình thế trong đó một chút hóm hỉnh có thể thay đổi nhịp của một cuộc đối đầu.",
+        "meta_description": "Mạnh Hạo xuất hiện từ những chương đầu của Ngã Dục Phong Thiên với xuất thân nho sinh. Thói quen quan sát tiếp tục theo anh vào môi trường tu luyện.",
+        "work": "nga-duc-phong-thien",
+        "artwork_key": "river",
+        "meta_title": "Mạnh Hạo – Hồ sơ nhân vật văn học",
+        "sort_order": 130,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "bach-tieu-thuan",
+        "name": "Bạch Tiểu Thuần",
+        "original_name": "白小纯",
+        "refs": [
+            "will"
+        ],
+        "short_description": "Bạch Tiểu Thuần là nhân vật chính của Nhất Niệm Vĩnh Hằng. Mong sống lâu và tránh hiểm nguy là động cơ dễ nhận ra ngay từ những chặng đầu.",
+        "description": "Sự dè dặt của anh thường đi cạnh lòng tò mò. Khi hai điều ấy kéo nhân vật theo hai hướng khác nhau, truyện có chỗ cho hài hước mà vẫn giữ được sức căng của việc phải làm quen với một môn phái.",
+        "meta_description": "Bạch Tiểu Thuần là nhân vật chính của Nhất Niệm Vĩnh Hằng. Mong sống lâu và tránh hiểm nguy là động cơ dễ nhận ra ngay từ những chặng đầu.",
+        "work": "nhat-niem-vinh-hang",
+        "artwork_key": "plum",
+        "meta_title": "Bạch Tiểu Thuần – Hồ sơ nhân vật văn học",
+        "sort_order": 140,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "han-lap",
+        "name": "Hàn Lập",
+        "original_name": "韩立",
+        "refs": [
+            "han",
+            "wanginterview"
+        ],
+        "short_description": "Hàn Lập là nhân vật trung tâm của Phàm Nhân Tu Tiên. Từ hoàn cảnh bình thường, anh học cách chuẩn bị, quan sát và giữ đường lui.",
+        "description": "Điểm đáng đọc nằm ở tiến trình, từ việc nhận diện rủi ro đến thử một lựa chọn trong điều kiện không hoàn hảo. Tài liệu chuyển thể chỉ dùng để đối chiếu nhận diện. Hồ sơ tập trung vào nguyên tác.",
+        "meta_description": "Hàn Lập là nhân vật trung tâm của Phàm Nhân Tu Tiên. Từ hoàn cảnh bình thường, anh học cách chuẩn bị, quan sát và giữ đường lui.",
+        "work": "pham-nhan-tu-tien",
+        "artwork_key": "pine",
+        "meta_title": "Hàn Lập – Hồ sơ nhân vật văn học",
+        "sort_order": 150,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tu-phuong-nien",
+        "name": "Từ Phượng Niên",
+        "original_name": "徐凤年",
+        "refs": [
+            "snow"
+        ],
+        "short_description": "Từ Phượng Niên là nhân vật trung tâm của Tuyết Trung Hãn Đao Hành, xuất thân Bắc Lương. Hành trình của anh đi qua cả giang hồ lẫn triều chính.",
+        "description": "Vị trí của Từ Phượng Niên khiến một chuyến đi riêng có thể kéo theo hệ quả công khai. Có thể đọc nhân vật từ sức căng giữa điều anh tự chọn và những trách nhiệm gắn với xuất thân.",
+        "meta_description": "Từ Phượng Niên là nhân vật trung tâm của Tuyết Trung Hãn Đao Hành, xuất thân Bắc Lương. Hành trình của anh đi qua cả giang hồ lẫn triều chính.",
+        "work": "tuyet-trung-han-dao-hanh",
+        "artwork_key": "plum",
+        "meta_title": "Từ Phượng Niên – Hồ sơ nhân vật văn học",
+        "sort_order": 160,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ly-thuan-cuong",
+        "name": "Lý Thuần Cương",
+        "original_name": "李淳罡",
+        "refs": [
+            "snow"
+        ],
+        "short_description": "Lý Thuần Cương là kiếm khách trong Tuyết Trung Hãn Đao Hành. Những chặng ông xuất hiện cho thấy giang hồ được nhìn khác nhau qua từng thế hệ.",
+        "description": "Khi giang hồ hiện lên qua nhiều đời người, danh tiếng, kinh nghiệm và giới hạn bản thân không còn là một. Nhân vật giúp mở góc nhìn ấy, bên cạnh hành trình của những người trẻ đang học cách tự chịu trách nhiệm.",
+        "meta_description": "Lý Thuần Cương là kiếm khách trong Tuyết Trung Hãn Đao Hành. Những chặng ông xuất hiện cho thấy giang hồ được nhìn khác nhau qua từng thế hệ.",
+        "work": "tuyet-trung-han-dao-hanh",
+        "artwork_key": "plum",
+        "meta_title": "Lý Thuần Cương – Hồ sơ nhân vật văn học",
+        "sort_order": 170,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ninh-khuyet",
+        "name": "Ninh Khuyết",
+        "original_name": "宁缺",
+        "refs": [
+            "ning",
+            "mao"
+        ],
+        "short_description": "Ninh Khuyết là nhân vật trung tâm của Tương Dạ. Hành trình của anh đi từ sinh tồn đến học hỏi trong một thế giới có nhiều trật tự chồng lên nhau.",
+        "description": "Nhân vật có thể được đọc từ cách phân biệt điều thiết yếu cho mình với điều các thiết chế đòi hỏi. Nguồn WeTV chỉ đối chiếu danh tính trong chuyển thể, vì vậy hồ sơ tránh dùng tình tiết riêng của phim làm thông tin nguyên tác.",
+        "meta_description": "Ninh Khuyết là nhân vật trung tâm của Tương Dạ. Hành trình của anh đi từ sinh tồn đến học hỏi trong một thế giới có nhiều trật tự chồng lên nhau.",
+        "work": "tuong-da",
+        "artwork_key": "plum",
+        "meta_title": "Ninh Khuyết – Hồ sơ nhân vật văn học",
+        "sort_order": 180,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thach-hao",
+        "name": "Thạch Hạo",
+        "original_name": "石昊",
+        "refs": [
+            "shi",
+            "chendong"
+        ],
+        "short_description": "Thạch Hạo là nhân vật trung tâm của Hoàn Mỹ Thế Giới. Điểm nhìn thay đổi theo từng chặng anh trưởng thành và ra khỏi phạm vi ban đầu.",
+        "description": "Quy mô thế giới trong truyện mở dần với kinh nghiệm của Thạch Hạo. Một cách đọc là chú ý những hiểu biết mới buộc anh nhìn lại cách đánh giá người và nơi chốn. Trang WeTV dùng để nhận diện bản chuyển thể.",
+        "meta_description": "Thạch Hạo là nhân vật trung tâm của Hoàn Mỹ Thế Giới. Điểm nhìn thay đổi theo từng chặng anh trưởng thành và ra khỏi phạm vi ban đầu.",
+        "work": "hoan-my-the-gioi",
+        "artwork_key": "river",
+        "meta_title": "Thạch Hạo – Hồ sơ nhân vật văn học",
+        "sort_order": 190,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "tieu-viem",
+        "name": "Tiêu Viêm",
+        "original_name": "萧炎",
+        "refs": [
+            "xiao",
+            "potatobooks"
+        ],
+        "short_description": "Tiêu Viêm là nhân vật trung tâm của Đấu Phá Thương Khung. Sau khi mất vị thế ban đầu, anh tìm một lối đi mới qua việc học và rèn luyện.",
+        "description": "Việc phải bắt đầu lại cho phép độc giả theo dõi vai trò của phương pháp, người chỉ dẫn và hoàn cảnh. Nguồn chuyển thể được ghi riêng để phân biệt các thông tin nhận diện với tình tiết của văn bản nguyên tác.",
+        "meta_description": "Tiêu Viêm là nhân vật trung tâm của Đấu Phá Thương Khung. Sau khi mất vị thế ban đầu, anh tìm một lối đi mới qua việc học và rèn luyện.",
+        "work": "dau-pha-thuong-khung",
+        "artwork_key": "pine",
+        "meta_title": "Tiêu Viêm – Hồ sơ nhân vật văn học",
+        "sort_order": 200,
+        "catalog_status": "published"
+    }
+]

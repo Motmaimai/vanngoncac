@@ -1,0 +1,163 @@
+[
+    {
+        "slug": "phong-hoa-hi-chu-hau",
+        "name": "Phong Hỏa Hí Chư Hầu",
+        "original_name": "烽火戏诸侯",
+        "refs": [
+            "feng",
+            "fengtalk"
+        ],
+        "short_description": "Qua Kiếm Lai và Tuyết Trung Hãn Đao Hành, tác giả đưa những lựa chọn đời thường, tình thầy trò và món nợ giang hồ vào hai thế giới kỳ ảo khác nhau.",
+        "description": "Trong Kiếm Lai, câu chuyện bắt đầu ở một trấn nhỏ và mở rộng theo bước chân người trẻ. Tuyết Trung Hãn Đao Hành đặt đường kiếm cạnh biến động triều chính. Trần Nhị Cẩu Đích Yêu Nghiệt Nhân Sinh cho thấy một hướng kể khác, đặt tham vọng và sinh kế vào bối cảnh đô thị.",
+        "meta_description": "Qua Kiếm Lai và Tuyết Trung Hãn Đao Hành, tác giả đưa những lựa chọn đời thường, tình thầy trò và món nợ giang hồ vào hai thế giới kỳ ảo khác nhau.",
+        "artwork_key": "mist",
+        "meta_title": "Phong Hỏa Hí Chư Hầu – Tác giả văn học mạng",
+        "sort_order": 10,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "co-chan-nhan",
+        "name": "Cổ Chân Nhân",
+        "original_name": "蛊真人",
+        "refs": [
+            "gu",
+            "craft"
+        ],
+        "short_description": "Cổ Chân Nhân là bút danh của tác giả đứng tên tiểu thuyết Cổ Chân Nhân và Tiên Công Khai Vật. Tên người viết và tên tác phẩm đầu tiên trùng nhau.",
+        "description": "Trong truyện cùng tên, hệ thống cổ khiến mỗi bước thay đổi sức mạnh đi kèm sự đánh đổi. Tiên Công Khai Vật mở một hướng đọc khác qua cơ quan và kỹ nghệ. Có thể đặt hai bộ cạnh nhau để quan sát cách công cụ và nguồn lực chi phối quyết định của nhân vật.",
+        "meta_description": "Cổ Chân Nhân là bút danh của tác giả đứng tên tiểu thuyết Cổ Chân Nhân và Tiên Công Khai Vật. Tên người viết và tên tác phẩm đầu tiên trùng nhau.",
+        "artwork_key": "mist",
+        "meta_title": "Cổ Chân Nhân – Tác giả văn học mạng",
+        "sort_order": 20,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nhi-can",
+        "name": "Nhĩ Căn",
+        "original_name": "耳根",
+        "refs": [
+            "ergen",
+            "will",
+            "truth",
+            "heaven"
+        ],
+        "short_description": "Nhĩ Căn viết Tiên Nghịch, Cầu Ma, Ngã Dục Phong Thiên và Nhất Niệm Vĩnh Hằng. Các bộ cùng thuộc tiên hiệp nhưng có nhịp kể và điểm nhìn khác nhau.",
+        "description": "Con đường tu luyện thường gắn với sự thay đổi cách nhân vật nhìn người và thế giới. Tiên Nghịch và Nhất Niệm Vĩnh Hằng cho thấy độ chênh giữa giọng kể trầm và những tình huống hài. Đó là hai điểm bắt đầu phù hợp để đọc sự biến đổi của một mô-típ qua nhiều tác phẩm.",
+        "meta_description": "Nhĩ Căn viết Tiên Nghịch, Cầu Ma, Ngã Dục Phong Thiên và Nhất Niệm Vĩnh Hằng. Các bộ cùng thuộc tiên hiệp nhưng có nhịp kể và điểm nhìn khác nhau.",
+        "artwork_key": "pine",
+        "meta_title": "Nhĩ Căn – Tác giả văn học mạng",
+        "sort_order": 30,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "mieu-ni",
+        "name": "Miêu Nị",
+        "original_name": "猫腻",
+        "refs": [
+            "mao",
+            "maobooks"
+        ],
+        "short_description": "Miêu Nị là tác giả của Khánh Dư Niên, Tương Dạ, Trạch Thiên Ký và Chu Tước Ký. Danh mục của ông trải từ triều đình giả tưởng đến thế giới huyền ảo.",
+        "description": "Một góc đọc xuyên qua các bối cảnh là cách cá nhân gặp những thể chế đã có trước mình. Hiểu biết, quan hệ thầy trò và sự hoài nghi trước luật lệ vận hành khác nhau giữa các bộ truyện, giúp phân biệt chúng ngoài nhãn thể loại.",
+        "meta_description": "Miêu Nị là tác giả của Khánh Dư Niên, Tương Dạ, Trạch Thiên Ký và Chu Tước Ký. Danh mục của ông trải từ triều đình giả tưởng đến thế giới huyền ảo.",
+        "artwork_key": "river",
+        "meta_title": "Miêu Nị – Tác giả văn học mạng",
+        "sort_order": 40,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "than-dong",
+        "name": "Thần Đông",
+        "original_name": "辰东",
+        "refs": [
+            "chendong"
+        ],
+        "short_description": "Thần Đông viết Thần Mộ, Già Thiên, Hoàn Mỹ Thế Giới và Thánh Khư. Ông thường mở rộng câu chuyện qua nhiều thời đại và những địa vực khác nhau.",
+        "description": "Bài nhìn lại chặng sáng tác trên Qidian ghi lại thứ tự tác giả theo đuổi các đề tài này. Người đọc có thể đối chiếu cách một biến cố đơn lẻ ở đầu truyện dần mở ra bối cảnh với lịch sử, truyền thuyết và xung đột rộng hơn.",
+        "meta_description": "Thần Đông viết Thần Mộ, Già Thiên, Hoàn Mỹ Thế Giới và Thánh Khư. Ông thường mở rộng câu chuyện qua nhiều thời đại và những địa vực khác nhau.",
+        "artwork_key": "river",
+        "meta_title": "Thần Đông – Tác giả văn học mạng",
+        "sort_order": 50,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "thien-tam-tho-dau",
+        "name": "Thiên Tàm Thổ Đậu",
+        "original_name": "天蚕土豆",
+        "refs": [
+            "potato",
+            "potatobooks"
+        ],
+        "short_description": "Thiên Tàm Thổ Đậu được biết đến với Đấu Phá Thương Khung, Vũ Động Càn Khôn và Đại Chúa Tể. Ba truyện mở rộng dần bản đồ thử thách và tu luyện.",
+        "description": "Nhịp tiến bộ được đặt vào hoàn cảnh cụ thể: học một kỹ năng, tìm đồng minh hoặc phải đánh giá lại khả năng. Đọc các bộ cạnh nhau cho thấy kiến thức của nhân vật thay đổi theo quy mô thế giới và theo mục tiêu họ theo đuổi.",
+        "meta_description": "Thiên Tàm Thổ Đậu được biết đến với Đấu Phá Thương Khung, Vũ Động Càn Khôn và Đại Chúa Tể. Ba truyện mở rộng dần bản đồ thử thách và tu luyện.",
+        "artwork_key": "plum",
+        "meta_title": "Thiên Tàm Thổ Đậu – Tác giả văn học mạng",
+        "sort_order": 60,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "vong-ngu",
+        "name": "Vong Ngữ",
+        "original_name": "忘语",
+        "refs": [
+            "wangyu",
+            "wanginterview"
+        ],
+        "short_description": "Vong Ngữ viết Phàm Nhân Tu Tiên, Ma Thiên Ký và Huyền Giới Chi Môn. Các tác phẩm của ông quan tâm đến việc học cách tồn tại trong môi trường mới.",
+        "description": "Phàm Nhân Tu Tiên là điểm vào để đọc lối kể chú trọng chuẩn bị và cân nhắc rủi ro. Hai tác phẩm còn lại mở các tình thế khác, từ thoát khỏi nơi giam giữ đến một hành trình võ đạo. Không cần xem các nhân vật như những biến thể của cùng một số phận.",
+        "meta_description": "Vong Ngữ viết Phàm Nhân Tu Tiên, Ma Thiên Ký và Huyền Giới Chi Môn. Các tác phẩm của ông quan tâm đến việc học cách tồn tại trong môi trường mới.",
+        "artwork_key": "plum",
+        "meta_title": "Vong Ngữ – Tác giả văn học mạng",
+        "sort_order": 70,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "ai-tiem-thuy-dich-o-tac",
+        "name": "Ái Tiềm Thủy Đích Ô Tặc",
+        "original_name": "爱潜水的乌贼",
+        "refs": [
+            "squid",
+            "squidbooks"
+        ],
+        "short_description": "Ái Tiềm Thủy Đích Ô Tặc viết Quỷ Bí Chi Chủ, Nhất Thế Chi Tôn và Trường Dạ Dư Hỏa, đi qua bí ẩn đô thị, huyền huyễn và hậu thảm họa.",
+        "description": "Có thể đọc ba tác phẩm theo cách mỗi thế giới phân phối thông tin: điều gì người mới đến được phép biết và cộng đồng nào nắm phần còn lại. Các cuộc phỏng vấn ghi nhận tác giả thay đổi đề tài rõ rệt giữa những giai đoạn sáng tác.",
+        "meta_description": "Ái Tiềm Thủy Đích Ô Tặc viết Quỷ Bí Chi Chủ, Nhất Thế Chi Tôn và Trường Dạ Dư Hỏa, đi qua bí ẩn đô thị, huyền huyễn và hậu thảm họa.",
+        "artwork_key": "pine",
+        "meta_title": "Ái Tiềm Thủy Đích Ô Tặc – Tác giả văn học mạng",
+        "sort_order": 80,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "nga-cat-tay-hong-thi",
+        "name": "Ngã Cật Tây Hồng Thị",
+        "original_name": "我吃西红柿",
+        "refs": [
+            "tomato",
+            "tomatobooks"
+        ],
+        "short_description": "Ngã Cật Tây Hồng Thị là tác giả Tinh Thần Biến, Bàn Long và Thôn Phệ Tinh Không. Danh mục trải từ tu luyện phương Đông đến một Trái Đất tương lai.",
+        "description": "So sánh ba bộ cho thấy nhịp khám phá đổi theo nơi nhân vật đặt chân tới. Mỗi lần phạm vi từ gia môn, lục địa đến vũ trụ được mở rộng, những giới hạn cũ lại cần được giải thích bằng một luật lệ mới.",
+        "meta_description": "Ngã Cật Tây Hồng Thị là tác giả Tinh Thần Biến, Bàn Long và Thôn Phệ Tinh Không. Danh mục trải từ tu luyện phương Đông đến một Trái Đất tương lai.",
+        "artwork_key": "pine",
+        "meta_title": "Ngã Cật Tây Hồng Thị – Tác giả văn học mạng",
+        "sort_order": 90,
+        "catalog_status": "published"
+    },
+    {
+        "slug": "phong-lang-thien-ha",
+        "name": "Phong Lăng Thiên Hạ",
+        "original_name": "风凌天下",
+        "refs": [
+            "ling",
+            "lingtalk"
+        ],
+        "short_description": "Phong Lăng Thiên Hạ là tác giả Ngạo Thế Cửu Trọng Thiên. Bộ truyện đưa Sở Dương trở về quá khứ và đặt nhân vật vào một hành trình có thể làm lại.",
+        "description": "Trong cuộc phỏng vấn về nghề, tác giả nhắc đến nhiều bộ truyện viết trước và sau Ngạo Thế Cửu Trọng Thiên. Riêng tác phẩm này là một điểm vào cho độc giả quan tâm đến hệ quả của việc nhân vật nhớ những lựa chọn mà người chung quanh chưa trải qua.",
+        "meta_description": "Phong Lăng Thiên Hạ là tác giả Ngạo Thế Cửu Trọng Thiên. Bộ truyện đưa Sở Dương trở về quá khứ và đặt nhân vật vào một hành trình có thể làm lại.",
+        "artwork_key": "river",
+        "meta_title": "Phong Lăng Thiên Hạ – Tác giả văn học mạng",
+        "sort_order": 100,
+        "catalog_status": "published"
+    }
+]

@@ -1,0 +1,12 @@
+@import 'tailwindcss';
+@import './van-ngon-cac.css';
+@import './home-editorial.css';
+@import './literary-library.css';
+@import './universe.css';
+@import './random-reading.css';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+

@@ -1,0 +1,34 @@
+[
+  {
+    "stable_key": "truyen-kieu-cam-ngo-01",
+    "title": "Một nấm mồ có người dừng lại",
+    "content": "Có những cảnh đổi hướng một câu chuyện chỉ vì một người chịu dừng lại ở nơi người khác thường đi qua.",
+    "content_type": "editorial_reflection",
+    "language": "vi",
+    "interpretation": "Cảnh viếng mộ Đạm Tiên cho người đọc thấy lòng thương nảy sinh trước khi nhân vật có đầy đủ thông tin về đời người đã khuất. Nhịp dừng ấy đáng chú ý trong mạch đi chơi mùa xuân.",
+    "reflection": "Việc dành chỗ cho chuyện của người dưng không sửa được điều đã qua. Nó có thể làm thay đổi điều những người còn sống cho là đáng nhớ.",
+    "topic_slugs": [
+      "long-trac-an",
+      "nhan-sinh"
+    ],
+    "source_id": "kieu-nom-foundation",
+    "chapter": null,
+    "seo_description": "Cảnh viếng mộ Đạm Tiên cho người đọc thấy lòng thương nảy sinh trước khi nhân vật có đầy đủ thông tin về đời người đã khuất. Nhịp dừng ấy đáng chú ý trong mạch đi chơi mùa…"
+  },
+  {
+    "stable_key": "truyen-kieu-long-thuong-truoc-mo-dam-tien",
+    "title": "Lòng thương trước mộ Đạm Tiên",
+    "content": "Lòng đâu sẵn món thương tâm,\nThoắt nghe Kiều đã đầm đầm châu sa.",
+    "content_type": "public_domain_quotation",
+    "language": "vi",
+    "interpretation": "Cặp lục bát ghi phản ứng của Kiều sau khi nghe chuyện Đạm Tiên. Đây là lời người kể, nên bản ghi liên kết Nguyễn Du và tác phẩm mà không gán người phát ngôn là Thúy Kiều.",
+    "reflection": "Trong cảnh này, nỗi thương đến trước bất kỳ cách giải thích nào về số phận. Sự vội vã của bước đi được thay bằng một nhịp dừng. Nhịp dừng ấy nhắc người đọc rằng một người xa lạ vẫn có thể để lại dấu vết trong lòng ta.",
+    "topic_slugs": [
+      "long-trac-an",
+      "nhan-sinh"
+    ],
+    "source_id": "kieu-1866",
+    "chapter": "Bản Liễu Văn Đường 1866, đoạn Kiều nghe chuyện Đạm Tiên lúc tảo mộ, sau câu «Ấy mồ vô chủ ai mà viếng thăm».",
+    "seo_description": "Cặp lục bát Truyện Kiều bản Liễu Văn Đường 1866 về lòng thương của Kiều khi nghe chuyện Đạm Tiên."
+  }
+]
